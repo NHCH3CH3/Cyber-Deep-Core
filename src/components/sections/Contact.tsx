@@ -75,11 +75,17 @@ export function Contact() {
     setStatus("sending");
     setServerMsg("");
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/api/contact`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(trimmed),
       });
+      // Hospedagem estática (sem API): trata como envio não configurado
+      if (!res.ok && !(res.headers.get("content-type") || "").includes("json")) {
+        setServerMsg("O envio do formulário ainda não foi configurado neste ambiente.");
+        setStatus("not_configured");
+        return;
+      }
       const json = await res.json().catch(() => ({}));
       if (res.ok && json.ok) {
         setStatus("success");

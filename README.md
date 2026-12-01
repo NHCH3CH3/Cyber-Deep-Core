@@ -71,3 +71,11 @@ src/
 - **Fontes auto-hospedadas** (Space Grotesk, Inter, JetBrains Mono via `@fontsource-variable` + `next/font/local`): sem dependência de rede no build e sem requisições a terceiros (melhor para LGPD e performance).
 - **Acessibilidade:** skip link, landmarks, foco visível, menu mobile com foco preso e ESC, tabs com navegação por setas, `aria-live` no ecossistema e no formulário, movimento reduzido respeitado globalmente.
 - **Deploy:** pronto para Vercel (zero configuração). Configure as variáveis de ambiente no painel do provedor.
+
+## Publicação
+
+**GitHub Pages (versão estática, automática):** o workflow `.github/workflows/deploy-pages.yml` publica o site a cada push na `main`.
+Ative uma vez em *Settings → Pages → Build and deployment → Source: GitHub Actions*. Endereço: `https://<usuario>.github.io/<repositorio>/`.
+Hospedagem estática não executa a rota `/api/contact`: o formulário valida os dados e avisa que o envio não está ativo (oferecendo WhatsApp/e-mail se configurados).
+
+**Vercel (recomendado para produção):** importe o repositório em vercel.com/new, defina `NEXT_PUBLIC_SITE_URL` e as variáveis do formulário. Tudo funciona, inclusive o envio.
