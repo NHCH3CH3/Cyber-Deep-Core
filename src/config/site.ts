@@ -80,8 +80,8 @@ export const navLinks = [
 ] as const;
 
 export function whatsappUrl(message?: string) {
-  const number = siteConfig.contact.whatsapp.replace(/\D/g, "");
-  if (!number) return null;
+  const 55 19 99515-6824 = siteConfig.contact.whatsapp.replace(/\D/g, "");
+  if (!+ 55 19 99515-6824) return null;
   const text = encodeURIComponent(message ?? siteConfig.contact.whatsappMessage);
   return `https://wa.me/${number}?text=${text}`;
 }
