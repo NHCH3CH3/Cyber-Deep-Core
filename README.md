@@ -91,3 +91,12 @@ src/
 **Formulário no GitHub Pages:** como não há servidor, as mensagens são enviadas pelo [FormSubmit](https://formsubmit.co) para o e-mail definido em `siteConfig.form.externalEndpoint`. Na **primeira** mensagem o FormSubmit manda um e-mail de ativação para esse endereço — clique em *Activate Form* uma única vez. Depois disso, todas as mensagens chegam normalmente.
 
 **Alternativa com servidor (Vercel):** importe o repositório em vercel.com/new. A rota `/api/contact` passa a ser usada (envio via Resend ou webhook — ver "Formulário de contato").
+
+## Visibilidade nas buscas (SEO)
+
+Já implementado no código: título e descrição em português com o nome da marca, variações do nome (`siteConfig.alternateNames`), dados estruturados `Organization` + `WebSite` (nome, logo, contato, serviços), `sitemap.xml`, `robots.txt`, `llms.txt` (para buscadores com IA), logo PNG e imagem de compartilhamento.
+
+Passos fora do código (uma vez, depois que o domínio estiver no ar):
+1. **Google Search Console** (search.google.com/search-console) → *Adicionar propriedade* → **Domínio** → `cyberdeepcore.com.br` → copie o registro **TXT** e crie-o na zona DNS do Registro.br (Tipo TXT, Nome vazio). Depois: *Sitemaps* → envie `sitemap.xml`; *Inspeção de URL* → `https://cyberdeepcore.com.br/` → *Solicitar indexação*.
+2. **Bing Webmaster Tools** (bing.com/webmasters) → *Importar do Google Search Console* (também cobre DuckDuckGo e Yahoo).
+3. **Perfis da marca** (LinkedIn empresa, Instagram, Google Perfil da Empresa) apontando para o site. Coloque os links em `siteConfig.social` — eles entram no rodapé e no `sameAs` dos dados estruturados.

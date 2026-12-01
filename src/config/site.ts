@@ -15,6 +15,18 @@ export const siteConfig = {
     "A CYBER DEEP CORE projeta, desenvolve e conecta soluções tecnológicas que transformam operações empresariais em estruturas digitais inteligentes, eficientes e escaláveis.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://cyberdeepcore.com.br",
   locale: "pt_BR",
+  /** Variações do nome que as pessoas podem digitar na busca. */
+  alternateNames: ["Cyber Deep Core", "CyberDeepCore", "Cyberdeepcore"],
+
+  /**
+   * Códigos de verificação de ferramentas de busca (opcional).
+   * Google Search Console → método "Tag HTML" → copie só o valor de content="...".
+   * Se verificar pelo DNS (recomendado), deixe vazio.
+   */
+  verification: {
+    google: "",
+    bing: "",
+  },
 
   contact: {
     /** E-mail comercial. Ex.: "contato@seudominio.com.br" */

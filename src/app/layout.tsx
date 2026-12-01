@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { siteConfig } from "@/config/site";
+import { solutions } from "@/content";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MotionProvider } from "@/components/ui/MotionProvider";
@@ -27,7 +28,7 @@ const mono = localFont({
   preload: false,
 });
 
-const title = `${siteConfig.name} — The Digital Infrastructure of What's Next`;
+const title = `${siteConfig.name} | Tecnologia, Software e Ecossistemas Digitais`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -35,6 +36,12 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   applicationName: siteConfig.name,
   keywords: [
+    "Cyber Deep Core",
+    "CYBER DEEP CORE",
+    "CyberDeepCore",
+    "cyberdeepcore",
+    "empresa de tecnologia",
+    "ecossistema digital",
     "arquitetura digital",
     "desenvolvimento de software",
     "software sob medida",
@@ -61,6 +68,11 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description: siteConfig.description },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
   formatDetection: { telephone: false, email: false, address: false },
+  category: "technology",
+  verification: {
+    google: siteConfig.verification.google || undefined,
+    other: siteConfig.verification.bing ? { "msvalidate.01": siteConfig.verification.bing } : undefined,
+  },
 };
 
 export const viewport: Viewport = {
@@ -72,16 +84,56 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const sameAs = Object.values(siteConfig.social).filter(Boolean);
+  const phone = siteConfig.contact.whatsapp ? `+${siteConfig.contact.whatsapp}` : undefined;
+  const orgId = `${siteConfig.url}/#organization`;
+  // Dados estruturados: ajudam o Google a reconhecer a marca, o nome do site e os serviços.
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: siteConfig.name,
-    url: siteConfig.url,
-    logo: `${siteConfig.url}/icon.svg`,
-    slogan: siteConfig.tagline,
-    description: siteConfig.description,
-    ...(sameAs.length ? { sameAs } : {}),
-    ...(siteConfig.contact.email ? { email: siteConfig.contact.email } : {}),
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": orgId,
+        name: siteConfig.name,
+        alternateName: siteConfig.alternateNames,
+        url: `${siteConfig.url}/`,
+        logo: { "@type": "ImageObject", url: `${siteConfig.url}/logo.png`, width: 512, height: 512 },
+        image: `${siteConfig.url}/logo.png`,
+        slogan: siteConfig.tagline,
+        description: siteConfig.description,
+        areaServed: { "@type": "Country", name: "Brasil" },
+        knowsAbout: solutions.map((s) => s.title),
+        ...(siteConfig.contact.email && { email: siteConfig.contact.email }),
+        ...(phone && { telephone: phone }),
+        ...((siteConfig.contact.email || phone) && {
+          contactPoint: {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            availableLanguage: ["Portuguese", "English"],
+            areaServed: "BR",
+            ...(siteConfig.contact.email && { email: siteConfig.contact.email }),
+            ...(phone && { telephone: phone }),
+          },
+        }),
+        ...(sameAs.length && { sameAs }),
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Soluções",
+          itemListElement: solutions.map((s) => ({
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: s.title, description: `${s.lead} ${s.body}` },
+          })),
+        },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${siteConfig.url}/#website`,
+        name: siteConfig.name,
+        alternateName: siteConfig.alternateNames,
+        url: `${siteConfig.url}/`,
+        inLanguage: "pt-BR",
+        publisher: { "@id": orgId },
+      },
+    ],
   };
 
   return (

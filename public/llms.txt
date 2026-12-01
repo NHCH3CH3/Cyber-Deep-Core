@@ -1,0 +1,23 @@
+# CYBER DEEP CORE
+
+> Empresa brasileira de tecnologia que projeta, desenvolve e conecta soluções tecnológicas que transformam operações empresariais em estruturas digitais inteligentes, eficientes e escaláveis. Digital Infrastructure. Intelligent Solutions.
+
+Site oficial: https://cyberdeepcore.com.br/
+Contato: cyberdeepcore@gmail.com · WhatsApp +55 19 99515-6824
+
+## Soluções
+- Digital Architecture — estruturação de ecossistemas digitais empresariais.
+- Software Development — sistemas e aplicações personalizadas.
+- Business Intelligence — dashboards, painéis gerenciais e inteligência operacional.
+- Financial Intelligence — painéis financeiros, indicadores e análise de resultados.
+- Digital Infrastructure — servidores, ambientes digitais e arquitetura tecnológica.
+- Web Experience — websites institucionais, plataformas digitais e presença online.
+- Automation & Integration — integração entre sistemas, processos e plataformas.
+- Brand & Digital Positioning — estratégia de posicionamento e identidade digital.
+
+## Abordagem
+Discovery → Architecture → Development → Evolution.
+
+## Páginas
+- [Início](https://cyberdeepcore.com.br/)
+- [Política de Privacidade](https://cyberdeepcore.com.br/privacidade/)
