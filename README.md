@@ -74,8 +74,20 @@ src/
 
 ## Publicação
 
-**GitHub Pages (versão estática, automática):** o workflow `.github/workflows/deploy-pages.yml` publica o site a cada push na `main`.
-Ative uma vez em *Settings → Pages → Build and deployment → Source: GitHub Actions*. Endereço: `https://<usuario>.github.io/<repositorio>/`.
-Hospedagem estática não executa a rota `/api/contact`: o formulário valida os dados e avisa que o envio não está ativo (oferecendo WhatsApp/e-mail se configurados).
+**Produção: GitHub Pages em https://cyberdeepcore.com.br**
 
-**Vercel (recomendado para produção):** importe o repositório em vercel.com/new, defina `NEXT_PUBLIC_SITE_URL` e as variáveis do formulário. Tudo funciona, inclusive o envio.
+- O workflow `.github/workflows/deploy-pages.yml` publica a cada push na `main` (export estático na raiz do domínio).
+- `public/CNAME` contém o domínio. Em *Settings → Pages → Custom domain* o domínio deve estar como `cyberdeepcore.com.br`, com **Enforce HTTPS** ativo.
+- DNS (no Registro.br ou no provedor do domínio):
+
+  | Tipo | Nome | Valor |
+  | --- | --- | --- |
+  | A | @ (raiz) | 185.199.108.153 |
+  | A | @ (raiz) | 185.199.109.153 |
+  | A | @ (raiz) | 185.199.110.153 |
+  | A | @ (raiz) | 185.199.111.153 |
+  | CNAME | www | nhch3ch3.github.io |
+
+**Formulário no GitHub Pages:** como não há servidor, as mensagens são enviadas pelo [FormSubmit](https://formsubmit.co) para o e-mail definido em `siteConfig.form.externalEndpoint`. Na **primeira** mensagem o FormSubmit manda um e-mail de ativação para esse endereço — clique em *Activate Form* uma única vez. Depois disso, todas as mensagens chegam normalmente.
+
+**Alternativa com servidor (Vercel):** importe o repositório em vercel.com/new. A rota `/api/contact` passa a ser usada (envio via Resend ou webhook — ver "Formulário de contato").

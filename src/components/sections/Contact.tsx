@@ -8,6 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
+import { submitContact } from "@/lib/submitContact";
 import {
   contactFields,
   maskPhone,
@@ -75,25 +76,14 @@ export function Contact() {
     setStatus("sending");
     setServerMsg("");
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/api/contact`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(trimmed),
-      });
-      // Hospedagem estática (sem API): trata como envio não configurado
-      if (!res.ok && !(res.headers.get("content-type") || "").includes("json")) {
-        setServerMsg("O envio do formulário ainda não foi configurado neste ambiente.");
-        setStatus("not_configured");
-        return;
-      }
-      const json = await res.json().catch(() => ({}));
-      if (res.ok && json.ok) {
+      const result = await submitContact(trimmed);
+      if (result.ok) {
         setStatus("success");
         return;
       }
-      if (json.errors) setErrors(json.errors);
-      setServerMsg(json.error || "Não foi possível enviar agora.");
-      setStatus(json.code === "NOT_CONFIGURED" ? "not_configured" : "error");
+      if (result.errors) setErrors(result.errors);
+      setServerMsg(result.error);
+      setStatus(result.notConfigured ? "not_configured" : "error");
     } catch {
       setServerMsg("Falha de conexão. Verifique sua internet e tente novamente.");
       setStatus("error");
@@ -314,7 +304,7 @@ export function Contact() {
                       >
                         <div role="alert" className="mt-10 rounded-xl border border-paper/15 bg-void/60 p-4 text-sm text-fog">
                           <p className="text-paper">{serverMsg}</p>
-                          {status === "not_configured" && (
+                          {(status === "not_configured" || status === "error") && (wa || siteConfig.contact.email) && (
                             <p className="mt-1">
                               {wa
                                 ? "Você pode enviar as mesmas informações agora pelo WhatsApp."

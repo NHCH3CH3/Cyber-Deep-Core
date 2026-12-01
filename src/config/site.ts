@@ -13,17 +13,17 @@ export const siteConfig = {
   signature: "Beyond the surface. Into the core.",
   description:
     "A CYBER DEEP CORE projeta, desenvolve e conecta soluções tecnológicas que transformam operações empresariais em estruturas digitais inteligentes, eficientes e escaláveis.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://cyberdeepcore.com.br",
   locale: "pt_BR",
 
   contact: {
     /** E-mail comercial. Ex.: "contato@seudominio.com.br" */
-    email: "",
+    email: "cyberdeepcore@gmail.com",
     /**
      * WhatsApp no formato internacional, somente dígitos.
      * Ex.: "5511999999999" (55 = Brasil, 11 = DDD).
      */
-    whatsapp: "",
+    whatsapp: "5519995156824",
     /** Mensagem inicial padrão enviada pelo botão de WhatsApp. */
     whatsappMessage:
       "Olá! Vim pelo site da CYBER DEEP CORE e gostaria de conversar sobre um projeto.",
@@ -40,6 +40,13 @@ export const siteConfig = {
 
   /** Opções do formulário de contato. */
   form: {
+    /**
+     * Serviço externo de envio usado na hospedagem estática (GitHub Pages),
+     * onde não há servidor. FormSubmit encaminha as mensagens para o e-mail.
+     * Na primeira mensagem, o FormSubmit envia um e-mail de ATIVAÇÃO para este
+     * endereço — é preciso clicar no link uma única vez.
+     */
+    externalEndpoint: "https://formsubmit.co/ajax/cyberdeepcore@gmail.com",
     segments: [
       "Indústria",
       "Varejo e e-commerce",
