@@ -25,7 +25,7 @@ export const siteConfig = {
    */
   verification: {
     google: "",
-    bing: "",
+    bing: "B03F7D1C75734811363E122438049A93",
   },
 
   contact: {
