@@ -302,7 +302,7 @@ ul, ol { list-style: none; }
 .hero__title {
   margin-top: 1.5rem; max-width: 15ch;
   font-family: var(--font-display); font-weight: 500;
-  font-size: clamp(2.6rem, 8.6vw, 6.75rem); line-height: 0.92; letter-spacing: -0.045em;
+  font-size: clamp(3.4rem, 8.6vw, 6.75rem); line-height: 0.92; letter-spacing: -0.045em;
 }
 @media (min-width: 768px) { .hero__title { margin-top: 2rem; } }
 .hero__line { display: block; overflow: hidden; padding-bottom: 0.06em; }
