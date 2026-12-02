@@ -74,11 +74,11 @@ src/
 
 ## Publicação
 
-**Produção: Vercel — https://cyberdeepcore.com.br**
+**Produção: Vercel — https://cyberdeepcore.com.br — versão HTML/CSS/JS (`site-html/`)**
 
-- Cada push na `main` publica automaticamente na Vercel.
-- Domínio configurado em Vercel → Settings → Domains (DNS no Registro.br: registro A da raiz para a Vercel e CNAME `www` → `cname.vercel-dns.com`).
-- Formulário: enviado pelo [FormSubmit](https://formsubmit.co) para o e-mail de `siteConfig.form.externalEndpoint` (na primeira mensagem, clique em *Activate Form* no e-mail recebido). Para usar a rota própria `/api/contact` (Resend ou webhook), defina `NEXT_PUBLIC_CONTACT_MODE=api` e as variáveis de `.env.example` na Vercel.
+- O `vercel.json` na raiz faz a Vercel publicar a pasta `site-html` como site estático (sem build). Edite os arquivos dessa pasta e envie para a `main`: o site atualiza sozinho.
+- Para voltar a publicar a versão Next.js, apague o `vercel.json`.
+- Formulário: FormSubmit, configurado em `site-html/js/config.js`.
 
 **Alternativa estática (GitHub Pages):** o workflow `.github/workflows/deploy-pages.yml` está disponível só para execução manual (Actions → Run workflow).
 
