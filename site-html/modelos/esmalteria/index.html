@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modelo Esmalteria · Catálogo CYBER DEEP CORE</title>
+  <meta name="description" content="Modelo demonstrativo de site para esmalteria criado pela CYBER DEEP CORE." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#F6F0FF" />
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../shared.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-model="Esmalteria">
+
+  <header class="top">
+    <div class="wrap">
+      <a href="#" class="logo"><i aria-hidden="true"></i>NAIL POP</a>
+      <nav class="nav" aria-label="Menu">
+        <a href="#provador">Provador</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#galeria">Galeria</a>
+      </nav>
+      <div class="top__right">
+        <a href="#agenda" class="btn btn--ink">Agendar</a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Unhas que <span class="hl">falam</span> por <span class="co">você.</span></h1>
+        <p>Esmaltação, alongamento e nail art com cor, brilho e personalidade. Escolha seu estilo, agende em segundos e saia daqui pronta para ser notada.</p>
+        <div class="hero__btns">
+          <a href="#provador" class="btn btn--lime">Testar cores ✨</a>
+          <a href="#agenda" class="btn btn--ink">Agendar horário</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="blob"></div>
+        <div class="hero__nails" id="hero-nails"></div>
+        <span class="badge badge--a">💅 +40 cores</span>
+        <span class="badge badge--b">Agenda online</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__t">
+    <span>Esmaltação</span><span>Alongamento</span><span>Nail art</span><span>Blindagem</span><span>Spa dos pés</span><span>Francesinha</span>
+    <span>Esmaltação</span><span>Alongamento</span><span>Nail art</span><span>Blindagem</span><span>Spa dos pés</span><span>Francesinha</span>
+  </div></div>
+
+  <!-- Provador de cores -->
+  <section class="section" id="provador">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal>Provador virtual</span>
+      <h2 data-reveal style="--d:.05s">Prove antes de pintar.</h2>
+      <p class="lead" data-reveal style="--d:.1s">Escolha a cor e o acabamento e veja como fica. Um recurso que deixa a cliente decidida antes mesmo de chegar.</p>
+      <div class="tryon">
+        <div class="tryon__stage" id="stage" aria-hidden="true"></div>
+        <div class="tryon__panel">
+          <div><p class="panel__label">Cor</p><div class="swatches" id="swatches"></div></div>
+          <div><p class="panel__label">Acabamento</p><div class="chips" id="finishes"></div></div>
+          <div>
+            <p class="panel__label">Sua escolha</p>
+            <p class="tryon__name" id="tryon-name" aria-live="polite"></p>
+          </div>
+          <a href="#agenda" class="btn btn--ink" style="justify-content:center">Quero essa! Agendar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="section" id="servicos" style="padding-top:1rem">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal>Serviços</span>
+      <h2 data-reveal style="--d:.05s">Do básico ao uau.</h2>
+      <div class="services">
+        <article class="svc" data-reveal><span class="svc__ico" style="background:var(--pink)">💅</span><h3>Esmaltação</h3><p>Mãos ou pés, cutilagem e acabamento impecável.</p><b><small>a partir de </small>R$ 35</b></article>
+        <article class="svc" data-reveal style="--d:.06s"><span class="svc__ico" style="background:var(--lilac)">✨</span><h3>Gel &amp; blindagem</h3><p>Brilho e resistência por semanas.</p><b><small>a partir de </small>R$ 90</b></article>
+        <article class="svc" data-reveal style="--d:.12s"><span class="svc__ico" style="background:var(--lime)">💎</span><h3>Alongamento</h3><p>Fibra ou molde F1, formato do seu jeito.</p><b><small>a partir de </small>R$ 160</b></article>
+        <article class="svc" data-reveal style="--d:.18s"><span class="svc__ico" style="background:var(--coral)">🎨</span><h3>Nail art</h3><p>Desenhos, pedrarias e efeitos especiais.</p><b><small>a partir de </small>R$ 10/unha</b></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agenda -->
+  <section class="section" id="agenda" style="padding-top:1rem">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal>Agenda online</span>
+      <h2 data-reveal style="--d:.05s">Escolha seu horário.</h2>
+      <div class="book">
+        <div>
+          <label class="panel__label" for="svc">Serviço</label>
+          <select id="svc">
+            <option>Esmaltação — R$ 35</option>
+            <option>Gel &amp; blindagem — R$ 90</option>
+            <option>Alongamento — R$ 160</option>
+            <option>Esmaltação + nail art — R$ 55</option>
+          </select>
+          <p class="panel__label" style="margin-top:1.25rem">Dia</p>
+          <div class="days" id="days"></div>
+          <p class="panel__label" style="margin-top:1.25rem">Horário</p>
+          <div class="times" id="times"></div>
+        </div>
+        <div class="book__summary" aria-live="polite">
+          <h3>Seu agendamento</h3>
+          <dl>
+            <dt>Serviço</dt><dd id="s-svc">—</dd>
+            <dt>Dia</dt><dd id="s-day">—</dd>
+            <dt>Horário</dt><dd id="s-time">Escolha um horário</dd>
+          </dl>
+          <a href="#" class="btn btn--ink" style="justify-content:center" data-demo="No seu site, o agendamento é confirmado na hora e você recebe tudo no WhatsApp ou na sua agenda online.">Confirmar agendamento</a>
+          <p style="font-size:.85rem;color:var(--soft)">Horários riscados = ocupados (exemplo).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section class="section" id="galeria" style="padding-top:1rem">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal>Galeria</span>
+      <h2 data-reveal style="--d:.05s">Inspirações da semana.</h2>
+      <div class="gallery" style="padding-bottom:1.5rem">
+        <div class="tile" style="background:radial-gradient(circle at 30% 30%,#ff8fc6 0 18%,transparent 19%),radial-gradient(circle at 70% 60%,#d7f75b 0 14%,transparent 15%),#b794f6">Pop dots</div>
+        <div class="tile" style="background:linear-gradient(160deg,#ffd1e3,#ff5a5f)">Degradê sunset</div>
+        <div class="tile" style="background:repeating-linear-gradient(45deg,#16121f 0 14px,#d7f75b 14px 28px)">Neon stripes</div>
+        <div class="tile" style="background:radial-gradient(circle,#fff 1px,transparent 1.5px) 0 0/10px 10px,linear-gradient(135deg,#b794f6,#6d4bd8)">Glitter galaxy</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="cta" data-reveal>
+        <h2>Bora brilhar?</h2>
+        <p>Garanta seu horário — as vagas de sexta e sábado acabam primeiro.</p>
+        <a href="#" class="btn" data-demo="No seu site, este botão abre o WhatsApp da sua esmalteria com uma mensagem pronta.">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>NAIL POP</b> · Seu endereço aqui · Seus horários · @suaesmalteria</p>
+    <p style="margin-top:.5rem">Modelo criado por <a href="../../index.html" style="text-decoration:underline">CYBER DEEP CORE</a> · <span data-year></span></p>
+  </footer>
+
+  <script src="../../js/config.js"></script>
+  <script src="../shared.js"></script>
+  <script>
+  (function () {
+    var COLORS = [["Coral Pop", "#ff5a5f"], ["Rosa Chiclete", "#ff8fc6"], ["Lilás Sonho", "#b794f6"], ["Verde Neon", "#c6ec3a"], ["Vermelho Clássico", "#c1121f"], ["Nude Rosé", "#e8b4a0"],
+                  ["Azul Bic", "#2f5bea"], ["Preto Total", "#16121f"], ["Menta", "#7fe0c0"], ["Amarelo Sol", "#ffd23f"], ["Vinho", "#6d1a36"], ["Branco Leite", "#f7f3ee"]];
+    var FINISHES = ["Cremoso", "Glitter", "Francesinha", "Degradê"];
+    var state = { c: 0, f: 0 };
+    var uid = 0;
+
+    function hand(color, finish, small) {
+      var id = "n" + (uid++);
+      var fingers = [[40, 70, 150], [110, 30, 190], [180, 18, 205], [250, 34, 188], [320, 84, 140]];
+      var defs = '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + color + '"/><stop offset="1" stop-color="#ffe3ef"/></linearGradient>' +
+        '<pattern id="' + id + 'p" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="' + color + '"/><circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".85"/><circle cx="6.5" cy="6" r=".8" fill="#fff" opacity=".6"/></pattern></defs>';
+      var out = '<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">' + defs;
+      fingers.forEach(function (f) {
+        var x = f[0], top = f[1], len = f[2], w = 56;
+        out += '<rect x="' + x + '" y="' + top + '" width="' + w + '" height="' + (len + 120) + '" rx="28" fill="#f2c4a6" stroke="#16121f" stroke-width="3"/>';
+        var nx = x + 8, ny = top + 8, nw = w - 16, nh = 62;
+        var nail = 'M' + nx + ' ' + (ny + nh) + ' C' + nx + ' ' + (ny + 14) + ' ' + (nx + 6) + ' ' + ny + ' ' + (nx + nw / 2) + ' ' + ny + ' C' + (nx + nw - 6) + ' ' + ny + ' ' + (nx + nw) + ' ' + (ny + 14) + ' ' + (nx + nw) + ' ' + (ny + nh) + ' Q' + (nx + nw / 2) + ' ' + (ny + nh + 10) + ' ' + nx + ' ' + (ny + nh) + 'Z';
+        var fill = finish === 1 ? "url(#" + id + "p)" : finish === 3 ? "url(#" + id + "g)" : finish === 2 ? "#f6d9cf" : color;
+        out += '<path d="' + nail + '" fill="' + fill + '" stroke="#16121f" stroke-width="2.5"/>';
+        if (finish === 2) out += '<path d="M' + nx + ' ' + (ny + 20) + ' C' + nx + ' ' + (ny + 6) + ' ' + (nx + 6) + ' ' + ny + ' ' + (nx + nw / 2) + ' ' + ny + ' C' + (nx + nw - 6) + ' ' + ny + ' ' + (nx + nw) + ' ' + (ny + 6) + ' ' + (nx + nw) + ' ' + (ny + 20) + ' Q' + (nx + nw / 2) + ' ' + (ny + 12) + ' ' + nx + ' ' + (ny + 20) + 'Z" fill="' + color + '" stroke="#16121f" stroke-width="2"/>';
+        out += '<path d="M' + (nx + 8) + ' ' + (ny + 18) + ' q2 -8 8 -10" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/>';
+      });
+      return out + '</svg>';
+    }
+
+    document.getElementById("hero-nails").innerHTML = hand("#ff5a5f", 0);
+    var stage = document.getElementById("stage");
+    function render() {
+      stage.innerHTML = hand(COLORS[state.c][1], state.f);
+      document.getElementById("tryon-name").textContent = COLORS[state.c][0] + " · " + FINISHES[state.f];
+    }
+    var sw = document.getElementById("swatches");
+    COLORS.forEach(function (c, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.style.background = c[1]; b.setAttribute("aria-label", c[0]); b.setAttribute("aria-pressed", String(i === 0)); b.title = c[0];
+      b.addEventListener("click", function () { state.c = i; sw.querySelectorAll("button").forEach(function (x, j) { x.setAttribute("aria-pressed", String(i === j)); }); render(); });
+      sw.appendChild(b);
+    });
+    var fin = document.getElementById("finishes");
+    FINISHES.forEach(function (f, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = f; b.setAttribute("aria-pressed", String(i === 0));
+      b.addEventListener("click", function () { state.f = i; fin.querySelectorAll("button").forEach(function (x, j) { x.setAttribute("aria-pressed", String(i === j)); }); render(); });
+      fin.appendChild(b);
+    });
+    render();
+
+    // Agenda (próximos 6 dias, sem domingos)
+    var days = document.getElementById("days"), times = document.getElementById("times");
+    var WD = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+    var d = new Date(), list = [];
+    while (list.length < 6) { d.setDate(d.getDate() + 1); if (d.getDay() !== 0) list.push(new Date(d)); }
+    var sel = { day: null, time: null };
+    function summary() {
+      document.getElementById("s-svc").textContent = document.getElementById("svc").value.split(" — ")[0];
+      document.getElementById("s-day").textContent = sel.day ? WD[sel.day.getDay()] + ", " + sel.day.getDate() + "/" + (sel.day.getMonth() + 1) : "—";
+      document.getElementById("s-time").textContent = sel.time || "Escolha um horário";
+    }
+    function renderTimes(seed) {
+      times.innerHTML = "";
+      ["09:00", "10:30", "12:00", "13:30", "15:00", "16:30", "18:00"].forEach(function (t, i) {
+        var b = document.createElement("button");
+        b.type = "button"; b.textContent = t;
+        b.disabled = (i * 7 + seed) % 4 === 0; // ocupados (exemplo)
+        b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", function () { sel.time = t; times.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); summary(); });
+        times.appendChild(b);
+      });
+    }
+    list.forEach(function (dt, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.innerHTML = "<small>" + WD[dt.getDay()] + "</small>" + dt.getDate();
+      b.setAttribute("aria-pressed", String(i === 0));
+      b.addEventListener("click", function () { sel.day = dt; sel.time = null; days.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); renderTimes(dt.getDate()); summary(); });
+      days.appendChild(b);
+    });
+    sel.day = list[0]; renderTimes(list[0].getDate());
+    document.getElementById("svc").addEventListener("change", summary);
+    summary();
+  })();
+  </script>
+</body>
+</html>

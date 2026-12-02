@@ -15,6 +15,8 @@ Abra a pasta no VS Code e edite direto.
 ```
 site-html/
 ├── index.html          ← página principal (todas as seções, comentadas)
+├── catalogo.html       ← catálogo "Seu site do seu jeito"
+├── modelos/            ← modelos navegáveis (um por pasta) + shared.css/shared.js
 ├── privacidade.html    ← política de privacidade
 ├── 404.html            ← página de erro
 ├── css/style.css       ← todo o visual (índice de seções no topo do arquivo)
@@ -34,6 +36,9 @@ site-html/
 | Cores, fontes, tamanhos | `css/style.css`, bloco **02. Variáveis** (`--signal` é o azul) |
 | Textos do mapa de ecossistema | `js/main.js`, lista `ECO_NODES` |
 | Título/descrição no Google | `<head>` do `index.html` (`<title>` e `meta description`) |
+| Cards do catálogo (textos, ordem) | `catalogo.html` |
+| Um modelo específico | `modelos/<nicho>/index.html` e `style.css` |
+| Prévias (imagens) do catálogo | `assets/modelos/*.jpg` |
 | Posição do núcleo 3D no topo | `js/hero-canvas.js`, função `setCamera` (`cx`) |
 
 Redes sociais aparecem no rodapé automaticamente quando preenchidas em `js/config.js`.
@@ -50,3 +55,10 @@ Qualquer hospedagem de site estático serve (Vercel, Netlify, GitHub Pages, Host
 Na Vercel: em *Settings → General → Root Directory*, informe `site-html` e, em *Build & Development Settings*, use **Framework Preset: Other** (sem comando de build). Assim o domínio passa a servir esta versão.
 
 > O site publicado hoje em cyberdeepcore.com.br usa a versão em Next.js (pasta raiz do repositório). As duas têm o mesmo visual e conteúdo; edite a que for usar em produção.
+
+## Catálogo de modelos
+
+`catalogo.html` lista os modelos de `modelos/`. Cada modelo é um site completo e navegável, com marca e preços **fictícios**, e mostra no topo a barra "Modelo demonstrativo" com o botão **Quero um site assim** (abre o WhatsApp de `js/config.js` com o nome do modelo).
+Botões com `data-demo="..."` exibem um aviso explicando o que fariam no site real.
+
+**Novo modelo:** copie uma pasta de `modelos/`, troque `data-model` no `<body>`, edite textos/cores, gere a prévia em `assets/modelos/<nicho>.jpg` (1280×800) e adicione o card em `catalogo.html`.

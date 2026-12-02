@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modelo Velas Aromáticas · Catálogo CYBER DEEP CORE</title>
+  <meta name="description" content="Modelo demonstrativo de loja virtual para velas aromáticas criado pela CYBER DEEP CORE." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#F6EFE6" />
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../shared.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-model="Vela aromática">
+
+  <header class="top">
+    <div class="wrap">
+      <a href="#" class="logo">lume <em>ateliê</em></a>
+      <nav class="nav" aria-label="Menu">
+        <a href="#loja">Loja</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#presentes">Presentes</a>
+      </nav>
+      <div class="top__right">
+        <button type="button" class="cart-btn" id="cart-open" aria-label="Abrir sacola">Sacola <b id="cart-count">0</b></button>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Velas artesanais · cera vegetal</p>
+        <h1>Acenda um <em>momento</em> só seu.</h1>
+        <p>Velas aromáticas feitas à mão, em pequenos lotes, com fragrâncias que transformam a casa em refúgio. Do primeiro fósforo ao último perfume.</p>
+        <div class="hero__btns">
+          <a href="#loja" class="btn btn--terra">Comprar agora</a>
+          <a href="#presentes" class="btn btn--line">Kits para presentear</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true" id="hero-candle"></div>
+    </div>
+  </section>
+
+  <section class="section" id="loja" style="padding-top:2rem">
+    <div class="wrap">
+      <p class="kicker" data-reveal>Loja</p>
+      <h2 data-reveal style="--d:.05s">Escolha pelo <em>clima.</em></h2>
+      <p class="lead" data-reveal style="--d:.1s">Preços ilustrativos. Adicione à sacola para ver como funciona a compra.</p>
+      <div class="filters" id="filters"></div>
+      <div class="shop" id="shop"></div>
+    </div>
+  </section>
+
+  <section class="section" id="ritual" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="ritual">
+        <div data-reveal>
+          <p class="kicker" style="color:var(--sand)">Ritual de acendimento</p>
+          <h2>Mais perfume, <em>mais tempo.</em></h2>
+          <p class="lead">Conteúdo que educa e encanta: dicas de uso que fazem sua cliente aproveitar cada vela — e voltar para comprar outra.</p>
+        </div>
+        <ol data-reveal style="--d:.1s">
+          <li><div><b>A primeira queima</b><span>Deixe derreter toda a superfície para evitar o efeito túnel.</span></div></li>
+          <li><div><b>Pavio sempre curto</b><span>Apare para cerca de 5 mm antes de cada uso.</span></div></li>
+          <li><div><b>Até 3 horas por vez</b><span>Assim o perfume se espalha sem desperdício de cera.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="presentes" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="kit">
+        <div class="kit__art" aria-hidden="true" id="kit-art"></div>
+        <div data-reveal>
+          <p class="kicker">Para presentear</p>
+          <h2>Kit <em>Trio Aconchego.</em></h2>
+          <p class="lead">Três velas, cartão escrito à mão e embalagem pronta para presente. Perfeito para datas especiais e presentes corporativos.</p>
+          <p style="margin-top:1.25rem;font-family:Fraunces,serif;font-size:1.8rem">R$ 189</p>
+          <div class="hero__btns" style="margin-top:1.25rem"><button type="button" class="btn btn--terra" id="kit-add">Adicionar à sacola</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>lume ateliê</b> · Envio para todo o Brasil (exemplo) · @suamarca</p>
+    <p style="margin-top:.5rem">Modelo criado por <a href="../../index.html" style="text-decoration:underline">CYBER DEEP CORE</a> · <span data-year></span></p>
+  </footer>
+
+  <!-- Sacola -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__bg" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-label="Sacola">
+      <div class="drawer__head"><h3>Sua sacola</h3><button type="button" data-close aria-label="Fechar">✕</button></div>
+      <ul class="drawer__list" id="cart-list"></ul>
+      <div class="drawer__total"><span>Total</span><span id="cart-total">R$ 0</span></div>
+      <a href="#" class="btn btn--terra" data-demo="No seu site, a compra é finalizada com Pix, cartão ou pelo WhatsApp, e o pedido chega organizado para você.">Finalizar compra</a>
+    </aside>
+  </div>
+
+  <script src="../../js/config.js"></script>
+  <script src="../shared.js"></script>
+  <script>
+  (function () {
+    function candle(wax, label, jar) {
+      jar = jar || "#ffffff";
+      return '<svg viewBox="0 0 160 220" xmlns="http://www.w3.org/2000/svg">' +
+        '<ellipse cx="80" cy="212" rx="62" ry="7" fill="#2b211b" opacity=".12"/>' +
+        '<g class="flame"><path d="M80 18c10 14 14 24 14 32a14 14 0 0 1-28 0c0-8 4-18 14-32z" fill="#ffb24d"/><path d="M80 34c5 8 7 13 7 17a7 7 0 0 1-14 0c0-4 2-9 7-17z" fill="#fff3c4"/></g>' +
+        '<path d="M80 64v14" stroke="#2b211b" stroke-width="3" stroke-linecap="round"/>' +
+        '<rect x="22" y="76" width="116" height="134" rx="18" fill="' + jar + '" fill-opacity=".55" stroke="#2b211b" stroke-width="2.5"/>' +
+        '<rect x="28" y="86" width="104" height="118" rx="13" fill="' + wax + '"/>' +
+        '<ellipse cx="80" cy="88" rx="52" ry="6" fill="#fff" opacity=".35"/>' +
+        '<rect x="40" y="128" width="80" height="46" rx="4" fill="#f6efe6" stroke="#2b211b" stroke-width="1.5"/>' +
+        '<text x="80" y="149" text-anchor="middle" font-family="Fraunces, serif" font-size="13" fill="#2b211b">lume</text>' +
+        '<text x="80" y="165" text-anchor="middle" font-family="Jost, sans-serif" font-size="8" letter-spacing="1.5" fill="#6f6258">' + label + '</text>' +
+        '<path d="M34 92v100" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35"/>' +
+        '</svg>';
+    }
+    document.getElementById("hero-candle").innerHTML = candle("#efe0c8", "LAVANDA");
+    document.getElementById("kit-art").innerHTML = candle("#d6e0cc", "SÁLVIA") + candle("#f3d2bf", "FIGO") + candle("#efe0c8", "BAUNILHA");
+
+    var MOODS = ["Todas", "Relaxar", "Energizar", "Aconchego"];
+    var PRODUCTS = [
+      ["Lavanda & Camomila", "Relaxar", "Lavanda francesa, camomila e almíscar branco.", 79, "#efe0c8", "#e9e3f3"],
+      ["Capim-limão", "Energizar", "Capim-limão, gengibre e folhas verdes.", 74, "#e8edc9", "#eef3dc"],
+      ["Baunilha Tostada", "Aconchego", "Baunilha, açúcar mascavo e madeira.", 84, "#f1dcc0", "#f3e3d2"],
+      ["Sálvia & Mar", "Relaxar", "Sálvia, sal marinho e cedro.", 82, "#d6e0cc", "#e2ebe6"],
+      ["Laranja & Canela", "Energizar", "Casca de laranja, canela e cravo.", 76, "#f6cfa8", "#f9e2cf"],
+      ["Figo & Cashmere", "Aconchego", "Figo maduro, âmbar e cashmere.", 89, "#f3d2bf", "#f2dfd8"],
+    ];
+    var cart = [];
+    var mood = 0;
+    var shop = document.getElementById("shop");
+    function renderShop() {
+      var list = PRODUCTS.filter(function (p) { return mood === 0 || p[1] === MOODS[mood]; });
+      shop.innerHTML = list.map(function (p, i) {
+        var idx = PRODUCTS.indexOf(p);
+        return '<article class="prod" style="animation-delay:' + i * 0.06 + 's"><div class="prod__art" style="background:' + p[5] + '"><span class="prod__mood">' + p[1] + '</span>' + candle(p[4], p[0].split(" ")[0].toUpperCase()) + '</div>' +
+          '<div class="prod__body"><h3>' + p[0] + '</h3><p class="prod__notes">' + p[2] + '</p><div class="prod__foot"><b>R$ ' + p[3] + '</b><button type="button" data-add="' + idx + '">Adicionar</button></div></div></article>';
+      }).join("");
+    }
+    var fl = document.getElementById("filters");
+    MOODS.forEach(function (m, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = m; b.setAttribute("aria-pressed", String(i === 0));
+      b.addEventListener("click", function () { mood = i; fl.querySelectorAll("button").forEach(function (x, j) { x.setAttribute("aria-pressed", String(i === j)); }); renderShop(); });
+      fl.appendChild(b);
+    });
+    renderShop();
+
+    // Sacola
+    var drawer = document.getElementById("drawer"), count = document.getElementById("cart-count");
+    function renderCart() {
+      var list = document.getElementById("cart-list");
+      list.innerHTML = cart.length ? cart.map(function (c, i) { return '<li><span>' + c[0] + '<small>R$ ' + c[1] + '</small></span><button type="button" data-rm="' + i + '">remover</button></li>'; }).join("") : '<li class="drawer__empty">Sua sacola está vazia.</li>';
+      document.getElementById("cart-total").textContent = "R$ " + cart.reduce(function (s, c) { return s + c[1]; }, 0);
+      count.textContent = cart.length;
+      count.classList.add("bump"); setTimeout(function () { count.classList.remove("bump"); }, 300);
+    }
+    function add(name, price, btn) {
+      cart.push([name, price]); renderCart();
+      if (btn) { btn.classList.add("added"); btn.textContent = "Adicionado ✓"; setTimeout(function () { btn.classList.remove("added"); btn.textContent = btn.id === "kit-add" ? "Adicionar à sacola" : "Adicionar"; }, 1400); }
+    }
+    function openCart(o) { drawer.classList.toggle("is-open", o); drawer.setAttribute("aria-hidden", String(!o)); }
+    shop.addEventListener("click", function (e) { var b = e.target.closest("[data-add]"); if (b) { var p = PRODUCTS[+b.dataset.add]; add(p[0], p[3], b); } });
+    document.getElementById("kit-add").addEventListener("click", function (e) { add("Kit Trio Aconchego", 189, e.currentTarget); openCart(true); });
+    document.getElementById("cart-open").addEventListener("click", function () { openCart(true); });
+    drawer.addEventListener("click", function (e) {
+      if (e.target.closest("[data-close]")) openCart(false);
+      var rm = e.target.closest("[data-rm]"); if (rm) { cart.splice(+rm.dataset.rm, 1); renderCart(); }
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") openCart(false); });
+    renderCart();
+  })();
+  </script>
+</body>
+</html>

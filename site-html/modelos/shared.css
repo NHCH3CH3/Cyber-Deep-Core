@@ -1,0 +1,76 @@
+/* ==========================================================================
+   MODELOS — base compartilhada
+   Fontes, reset, barra "Modelo demonstrativo", aviso (toast) e animações.
+   Cada modelo tem o próprio style.css com cores e layout.
+   ========================================================================== */
+@font-face { font-family: "Fraunces"; src: url("fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("fonts/jost.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Manrope"; src: url("fonts/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("fonts/playfair-display.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Syne"; src: url("fonts/syne.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "Pacifico"; src: url("fonts/pacifico.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+body { overflow-x: clip; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+ul, ol { list-style: none; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.wrap { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: 1.25rem; }
+@media (min-width: 768px) { .wrap { padding-inline: 2rem; } }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Barra de demonstração ------------------------------------------------- */
+.demo-bar {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+  padding: 0.5rem 0.75rem; background: #08090c; color: #f5f7fa;
+  font: 500 0.75rem/1.2 "Manrope", system-ui, sans-serif; letter-spacing: 0.02em;
+  border-bottom: 1px solid rgba(245, 247, 250, 0.1);
+}
+.demo-bar a { white-space: nowrap; }
+.demo-bar__back { opacity: 0.75; }
+.demo-bar__back:hover { opacity: 1; }
+.demo-bar__label { display: none; color: #8a94a6; }
+.demo-bar__label b { color: #f5f7fa; font-weight: 600; }
+@media (min-width: 640px) { .demo-bar__label { display: inline; } }
+.demo-bar__cta { background: #4d8dff; color: #fff; border-radius: 999px; padding: 0.45rem 0.9rem; font-weight: 700; transition: background 0.2s; }
+.demo-bar__cta:hover { background: #2f6bff; }
+
+/* Aviso ao clicar em ações do modelo ------------------------------------ */
+.demo-toast {
+  position: fixed; left: 50%; bottom: 1.25rem; z-index: 200; width: min(26rem, calc(100% - 2rem));
+  transform: translate(-50%, 150%); opacity: 0; transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s;
+  background: #08090c; color: #f5f7fa; border: 1px solid rgba(245, 247, 250, 0.12); border-radius: 1rem;
+  padding: 1rem 1.1rem; font: 400 0.875rem/1.5 "Manrope", system-ui, sans-serif; box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+}
+.demo-toast.is-on { transform: translate(-50%, 0); opacity: 1; }
+.demo-toast strong { display: block; font-weight: 700; margin-bottom: 0.2rem; }
+.demo-toast__row { margin-top: 0.75rem; display: flex; gap: 0.5rem; }
+.demo-toast__row a, .demo-toast__row button { border-radius: 999px; padding: 0.45rem 0.9rem; font-weight: 700; font-size: 0.8rem; }
+.demo-toast__row a { background: #4d8dff; color: #fff; }
+.demo-toast__row button { border: 1px solid rgba(245, 247, 250, 0.2); }
+
+/* Revelação ao rolar ----------------------------------------------------- */
+[data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); transition-delay: var(--d, 0s); }
+[data-reveal].is-in { opacity: 1; transform: none; }
+
+/* Menu mobile genérico (.nav + .nav-toggle) ------------------------------ */
+.nav-toggle { display: inline-flex; width: 2.5rem; height: 2.5rem; align-items: center; justify-content: center; border-radius: 999px; }
+.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; position: relative; transition: transform 0.3s; }
+.nav-toggle span::before, .nav-toggle span::after { content: ""; position: absolute; left: 0; }
+.nav-toggle span::before { top: -6px; } .nav-toggle span::after { top: 6px; }
+.is-menu-open .nav-toggle span { background: transparent; }
+.is-menu-open .nav-toggle span::before { transform: translateY(6px) rotate(45deg); }
+.is-menu-open .nav-toggle span::after { transform: translateY(-6px) rotate(-45deg); }
+@media (min-width: 900px) { .nav-toggle { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  [data-reveal] { opacity: 1; transform: none; }
+}

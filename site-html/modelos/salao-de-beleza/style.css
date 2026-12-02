@@ -1,0 +1,91 @@
+/* Modelo: Salão de beleza — "Studio Aurora" (marca fictícia) */
+:root { --bg: #0e0c0a; --bg2: #17130f; --gold: #c9a45c; --gold-l: #e7cd96; --cream: #f4ede2; --mut: #a89c8a; --line: rgba(201, 164, 92, 0.25); }
+body { background: var(--bg); color: var(--cream); font-family: "Jost", system-ui, sans-serif; font-weight: 300; font-size: 1.05rem; }
+h1, h2, h3, .logo { font-family: "Playfair Display", Georgia, serif; font-weight: 500; line-height: 1.02; letter-spacing: -0.01em; }
+em { font-style: italic; color: var(--gold-l); }
+.logo { font-size: 1.45rem; letter-spacing: 0.08em; }
+.logo small { display: block; font-family: "Jost", sans-serif; font-size: 0.55rem; letter-spacing: 0.5em; color: var(--gold); text-transform: uppercase; margin-top: 0.15rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; padding: 1rem 1.8rem; font-weight: 500; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; border: 1px solid var(--gold); transition: all 0.35s; }
+.btn--gold { background: var(--gold); color: var(--bg); }
+.btn--gold:hover { background: var(--gold-l); border-color: var(--gold-l); }
+.btn--line { color: var(--gold-l); }
+.btn--line:hover { background: rgba(201, 164, 92, 0.12); }
+.eyebrow { font-size: 0.72rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 1rem; }
+.eyebrow::before { content: ""; width: 2.5rem; height: 1px; background: var(--gold); }
+
+.top { position: sticky; top: 2.6rem; z-index: 50; background: rgba(14, 12, 10, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 5rem; }
+.nav { display: none; gap: 2.2rem; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
+.nav a:hover { color: var(--gold-l); }
+@media (min-width: 900px) { .nav { display: flex; } }
+.is-menu-open .nav { display: flex; position: fixed; inset: 7.6rem 0 auto 0; flex-direction: column; gap: 0; background: var(--bg); padding: 1rem 1.25rem 2rem; border-bottom: 1px solid var(--line); }
+.is-menu-open .nav a { padding: 1rem 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+.top__right { display: flex; align-items: center; gap: 0.5rem; }
+.top__right .btn { display: none; padding: 0.7rem 1.2rem; }
+@media (min-width: 560px) { .top__right .btn { display: inline-flex; } }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; min-height: calc(100svh - 7.6rem); display: flex; align-items: center; padding: 3rem 0; }
+.hero__bg { position: absolute; inset: 0; background: radial-gradient(60% 70% at 78% 40%, rgba(201, 164, 92, 0.22), transparent 70%); }
+.hero__art { position: absolute; right: -6rem; top: 50%; width: 42rem; transform: translateY(-50%); opacity: 0.9; }
+@media (max-width: 899px) { .hero__art { right: -12rem; width: 34rem; opacity: 0.35; } }
+.hero__art circle, .hero__art path { fill: none; stroke: var(--gold); }
+.ring { transform-origin: center; transform-box: fill-box; animation: rot 50s linear infinite; }
+.ring--r { animation-direction: reverse; animation-duration: 70s; }
+@keyframes rot { to { transform: rotate(360deg); } }
+.hero .wrap { position: relative; }
+.hero h1 { margin-top: 1.5rem; font-size: clamp(3rem, 9vw, 6.6rem); max-width: 12ch; }
+.hero p { margin-top: 1.5rem; max-width: 30rem; color: var(--mut); font-size: 1.15rem; }
+.hero__btns { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.hero__info { margin-top: 3.5rem; display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; font-size: 0.85rem; color: var(--mut); }
+.hero__info b { display: block; font-family: "Playfair Display", serif; font-weight: 500; font-size: 1.4rem; color: var(--cream); }
+
+.section { padding: 6rem 0; border-top: 1px solid var(--line); }
+.section h2 { margin-top: 1.25rem; font-size: clamp(2.4rem, 6vw, 4.2rem); }
+.lead { margin-top: 1.25rem; max-width: 34rem; color: var(--mut); }
+
+/* Cardápio de serviços */
+.menu { margin-top: 3rem; display: grid; gap: 3rem; }
+@media (min-width: 900px) { .menu { grid-template-columns: repeat(3, 1fr); } }
+.menu h3 { font-size: 1.6rem; color: var(--gold-l); padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.menu ul { margin-top: 1rem; display: grid; gap: 1rem; }
+.menu li { display: flex; align-items: baseline; gap: 0.5rem; }
+.menu li span:nth-child(2) { flex: 1; border-bottom: 1px dotted rgba(244, 237, 226, 0.25); transform: translateY(-4px); }
+.menu li b { font-weight: 500; color: var(--gold-l); white-space: nowrap; }
+
+/* Equipe */
+.team { margin-top: 3rem; display: grid; gap: 1.5rem; }
+@media (min-width: 700px) { .team { grid-template-columns: repeat(3, 1fr); } }
+.pro { position: relative; overflow: hidden; border: 1px solid var(--line); padding: 2rem; min-height: 20rem; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(180deg, transparent 30%, rgba(14, 12, 10, 0.9)), var(--bg2); transition: border-color 0.4s; }
+.pro:hover { border-color: var(--gold); }
+.pro__mono { position: absolute; top: 1.25rem; right: 1.5rem; font-family: "Playfair Display", serif; font-size: 7rem; line-height: 1; color: rgba(201, 164, 92, 0.15); transition: color 0.4s, transform 0.6s; }
+.pro:hover .pro__mono { color: rgba(201, 164, 92, 0.35); transform: translateY(-6px); }
+.pro h3 { font-size: 1.6rem; }
+.pro p { color: var(--mut); font-size: 0.95rem; margin-top: 0.3rem; }
+
+/* Agendamento */
+.booking { margin-top: 3rem; display: grid; gap: 1.5rem; }
+@media (min-width: 900px) { .booking { grid-template-columns: 1.3fr 0.7fr; } }
+.booking__steps { border: 1px solid var(--line); background: var(--bg2); padding: 1.5rem; display: grid; gap: 1.75rem; }
+@media (min-width: 768px) { .booking__steps { padding: 2.25rem; } }
+.bstep__title { display: flex; gap: 0.75rem; align-items: baseline; font-family: "Playfair Display", serif; font-size: 1.3rem; }
+.bstep__title span { font-family: "Jost", sans-serif; font-size: 0.75rem; color: var(--gold); letter-spacing: 0.2em; }
+.opts { margin-top: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.opts button { border: 1px solid var(--line); padding: 0.6rem 1rem; font-size: 0.9rem; transition: all 0.25s; text-align: left; }
+.opts button small { display: block; font-size: 0.72rem; color: var(--mut); letter-spacing: 0.08em; }
+.opts button:hover { border-color: var(--gold); }
+.opts button[aria-pressed="true"] { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.opts button[aria-pressed="true"] small { color: rgba(14, 12, 10, 0.7); }
+.opts button:disabled { opacity: 0.3; text-decoration: line-through; cursor: not-allowed; }
+.ticket { border: 1px solid var(--gold); padding: 2rem; display: grid; gap: 1rem; align-content: start; position: relative; background: radial-gradient(120% 60% at 50% 0%, rgba(201, 164, 92, 0.14), transparent); }
+.ticket h3 { font-size: 1.8rem; }
+.ticket dl { display: grid; gap: 0.75rem; }
+.ticket dt { font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
+.ticket dd { font-family: "Playfair Display", serif; font-size: 1.15rem; }
+.ticket .total { border-top: 1px solid var(--line); padding-top: 1rem; display: flex; justify-content: space-between; align-items: baseline; }
+.ticket .total b { font-family: "Playfair Display", serif; font-size: 1.8rem; font-weight: 500; color: var(--gold-l); }
+
+.quote { text-align: center; padding: 7rem 0; border-top: 1px solid var(--line); background: radial-gradient(50% 80% at 50% 50%, rgba(201, 164, 92, 0.1), transparent); }
+.quote p { font-family: "Playfair Display", serif; font-style: italic; font-size: clamp(1.8rem, 5vw, 3.4rem); max-width: 22ch; margin-inline: auto; line-height: 1.15; }
+.quote .btn { margin-top: 2.5rem; }
+.foot { border-top: 1px solid var(--line); padding: 3rem 0 6rem; text-align: center; color: var(--mut); font-size: 0.85rem; letter-spacing: 0.05em; }
