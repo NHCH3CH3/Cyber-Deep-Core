@@ -5,17 +5,18 @@ export type SubmitResult =
   | { ok: true }
   | { ok: false; error: string; errors?: ContactErrors; notConfigured?: boolean };
 
-const isStatic = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+// Padrão: envio pelo serviço externo (funciona em qualquer hospedagem, sem configuração).
+// Para usar a rota própria /api/contact (Resend/webhook), defina NEXT_PUBLIC_CONTACT_MODE=api.
+const useApi = process.env.NEXT_PUBLIC_CONTACT_MODE === "api";
 
 /**
  * Envia o formulário de contato.
- * - Hospedagem estática (GitHub Pages): envia direto ao serviço externo
- *   configurado em siteConfig.form.externalEndpoint (FormSubmit).
- * - Hospedagem com servidor (Vercel etc.): usa a rota /api/contact.
+ * - Padrão: serviço externo em siteConfig.form.externalEndpoint (FormSubmit).
+ * - NEXT_PUBLIC_CONTACT_MODE=api: rota própria /api/contact (Resend ou webhook).
  */
 export async function submitContact(data: ContactPayload): Promise<SubmitResult> {
   const endpoint = siteConfig.form.externalEndpoint;
-  if (isStatic && endpoint) return submitExternal(endpoint, data);
+  if (!useApi && endpoint) return submitExternal(endpoint, data);
   return submitApi(data);
 }
 
