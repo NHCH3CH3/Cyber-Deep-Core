@@ -1,0 +1,52 @@
+# CYBER DEEP CORE — versão HTML, CSS e JavaScript
+
+Versão do site em **HTML, CSS e JavaScript puros**: não precisa de instalação, build nem Node.js.
+Abra a pasta no VS Code e edite direto.
+
+## Como visualizar
+
+- **Mais simples:** dê dois cliques no `index.html`.
+- **Recomendado no VS Code:** instale a extensão **Live Server** (Ritwick Dey) → clique com o botão direito no `index.html` → **Open with Live Server**. A página recarrega sozinha a cada alteração salva.
+
+> O formulário só envia de verdade com o site publicado ou aberto via Live Server (o navegador bloqueia envios a partir de `file://`).
+
+## Estrutura
+
+```
+site-html/
+├── index.html          ← página principal (todas as seções, comentadas)
+├── privacidade.html    ← política de privacidade
+├── 404.html            ← página de erro
+├── css/style.css       ← todo o visual (índice de seções no topo do arquivo)
+├── js/config.js        ← WhatsApp, e-mail, formulário e redes sociais  ★ comece aqui
+├── js/main.js          ← menu, animações, ecossistema, abas, formulário
+├── js/hero-canvas.js   ← fundo 3D animado do topo
+├── assets/             ← logo, ícones, imagem de compartilhamento e fontes
+├── robots.txt · sitemap.xml · site.webmanifest · llms.txt  ← SEO
+```
+
+## O que editar onde
+
+| Quero mudar… | Arquivo |
+| --- | --- |
+| Número de WhatsApp, e-mail, redes sociais | `js/config.js` |
+| Textos de qualquer seção | `index.html` (procure o comentário `<!-- ===== N. NOME -->`) |
+| Cores, fontes, tamanhos | `css/style.css`, bloco **02. Variáveis** (`--signal` é o azul) |
+| Textos do mapa de ecossistema | `js/main.js`, lista `ECO_NODES` |
+| Título/descrição no Google | `<head>` do `index.html` (`<title>` e `meta description`) |
+| Posição do núcleo 3D no topo | `js/hero-canvas.js`, função `setCamera` (`cx`) |
+
+Redes sociais aparecem no rodapé automaticamente quando preenchidas em `js/config.js`.
+
+## Formulário
+
+Envia pelo **FormSubmit** para o e-mail em `js/config.js` (`formEndpoint`).
+Na **primeira** mensagem o FormSubmit manda um e-mail de ativação — clique em **Activate Form** uma vez.
+
+## Publicar
+
+Qualquer hospedagem de site estático serve (Vercel, Netlify, GitHub Pages, Hostinger…): envie o **conteúdo** desta pasta para a raiz do site.
+
+Na Vercel: em *Settings → General → Root Directory*, informe `site-html` e, em *Build & Development Settings*, use **Framework Preset: Other** (sem comando de build). Assim o domínio passa a servir esta versão.
+
+> O site publicado hoje em cyberdeepcore.com.br usa a versão em Next.js (pasta raiz do repositório). As duas têm o mesmo visual e conteúdo; edite a que for usar em produção.
