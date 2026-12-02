@@ -1,9 +1,10 @@
-# Publicação alternativa (estática) no GitHub Pages — DESATIVADA no automático.
-# O site oficial é publicado pela Vercel (https://cyberdeepcore.com.br).
-# Para usar o Pages de novo: Actions → "Deploy GitHub Pages" → Run workflow.
+# Publica a versão HTML/CSS/JS (pasta site-html) no GitHub Pages a cada push na main.
+# Não há build: os arquivos são enviados como estão.
 name: Deploy GitHub Pages
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -16,38 +17,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - name: Build (export estático)
-        env:
-          STATIC_EXPORT: "1"
-          NEXT_PUBLIC_STATIC_EXPORT: "1"
-          # Domínio próprio: site servido na raiz (sem basePath).
-          # O arquivo public/CNAME define o domínio para o GitHub Pages.
-          NEXT_PUBLIC_BASE_PATH: ""
-          NEXT_PUBLIC_SITE_URL: https://cyberdeepcore.com.br
-        run: |
-          # A rota de API não roda em hospedagem estática
-          rm -rf src/app/api
-          npm run build
-          touch out/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: out
-
   deploy:
-    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v5
+      - name: Preparar arquivos
+        run: |
+          echo "cyberdeepcore.com.br" > site-html/CNAME
+          touch site-html/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-html
       - id: deployment
         uses: actions/deploy-pages@v4
