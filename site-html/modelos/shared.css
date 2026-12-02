@@ -3,6 +3,7 @@
    Fontes, reset, barra "Modelo demonstrativo", aviso (toast) e animações.
    Cada modelo tem o próprio style.css com cores e layout.
    ========================================================================== */
+@font-face { font-family: "Space Grotesk"; src: url("../assets/fonts/space-grotesk.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 @font-face { font-family: "Fraunces"; src: url("fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Jost"; src: url("fonts/jost.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Manrope"; src: url("fonts/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
@@ -29,7 +30,7 @@ ul, ol { list-style: none; }
   position: sticky; top: 0; z-index: 100;
   display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
   padding: 0.5rem 0.75rem; background: #08090c; color: #f5f7fa;
-  font: 500 0.75rem/1.2 "Manrope", system-ui, sans-serif; letter-spacing: 0.02em;
+  font: 500 0.75rem/1.2 "Space Grotesk", system-ui, sans-serif; letter-spacing: 0.02em;
   border-bottom: 1px solid rgba(245, 247, 250, 0.1);
 }
 .demo-bar a { white-space: nowrap; }
@@ -46,7 +47,7 @@ ul, ol { list-style: none; }
   position: fixed; left: 50%; bottom: 1.25rem; z-index: 200; width: min(26rem, calc(100% - 2rem));
   transform: translate(-50%, 150%); opacity: 0; transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s;
   background: #08090c; color: #f5f7fa; border: 1px solid rgba(245, 247, 250, 0.12); border-radius: 1rem;
-  padding: 1rem 1.1rem; font: 400 0.875rem/1.5 "Manrope", system-ui, sans-serif; box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+  padding: 1rem 1.1rem; font: 400 0.875rem/1.5 "Space Grotesk", system-ui, sans-serif; box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
 }
 .demo-toast.is-on { transform: translate(-50%, 0); opacity: 1; }
 .demo-toast strong { display: block; font-weight: 700; margin-bottom: 0.2rem; }
