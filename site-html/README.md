@@ -50,11 +50,9 @@ Na **primeira** mensagem o FormSubmit manda um e-mail de ativação — clique e
 
 ## Publicar
 
-Qualquer hospedagem de site estático serve (Vercel, Netlify, GitHub Pages, Hostinger…): envie o **conteúdo** desta pasta para a raiz do site.
+O site **cyberdeepcore.com.br** é publicado pelo **GitHub Pages** a partir desta pasta: cada envio para a branch `main` do repositório atualiza o site em 1–2 minutos (workflow `.github/workflows/deploy-pages.yml`).
 
-Na Vercel: em *Settings → General → Root Directory*, informe `site-html` e, em *Build & Development Settings*, use **Framework Preset: Other** (sem comando de build). Assim o domínio passa a servir esta versão.
-
-> O site publicado hoje em cyberdeepcore.com.br usa a versão em Next.js (pasta raiz do repositório). As duas têm o mesmo visual e conteúdo; edite a que for usar em produção.
+Para enviar alterações pelo navegador: abra a pasta correspondente no GitHub → **Add file → Upload files** → arraste os arquivos alterados → **Commit changes**.
 
 ## Catálogo de modelos
 
