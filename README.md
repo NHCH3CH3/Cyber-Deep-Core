@@ -74,23 +74,13 @@ src/
 
 ## Publicação
 
-**Produção: GitHub Pages em https://cyberdeepcore.com.br**
+**Produção: Vercel — https://cyberdeepcore.com.br**
 
-- O workflow `.github/workflows/deploy-pages.yml` publica a cada push na `main` (export estático na raiz do domínio).
-- `public/CNAME` contém o domínio. Em *Settings → Pages → Custom domain* o domínio deve estar como `cyberdeepcore.com.br`, com **Enforce HTTPS** ativo.
-- DNS (no Registro.br ou no provedor do domínio):
+- Cada push na `main` publica automaticamente na Vercel.
+- Domínio configurado em Vercel → Settings → Domains (DNS no Registro.br: registro A da raiz para a Vercel e CNAME `www` → `cname.vercel-dns.com`).
+- Formulário: enviado pelo [FormSubmit](https://formsubmit.co) para o e-mail de `siteConfig.form.externalEndpoint` (na primeira mensagem, clique em *Activate Form* no e-mail recebido). Para usar a rota própria `/api/contact` (Resend ou webhook), defina `NEXT_PUBLIC_CONTACT_MODE=api` e as variáveis de `.env.example` na Vercel.
 
-  | Tipo | Nome | Valor |
-  | --- | --- | --- |
-  | A | @ (raiz) | 185.199.108.153 |
-  | A | @ (raiz) | 185.199.109.153 |
-  | A | @ (raiz) | 185.199.110.153 |
-  | A | @ (raiz) | 185.199.111.153 |
-  | CNAME | www | nhch3ch3.github.io |
-
-**Formulário no GitHub Pages:** como não há servidor, as mensagens são enviadas pelo [FormSubmit](https://formsubmit.co) para o e-mail definido em `siteConfig.form.externalEndpoint`. Na **primeira** mensagem o FormSubmit manda um e-mail de ativação para esse endereço — clique em *Activate Form* uma única vez. Depois disso, todas as mensagens chegam normalmente.
-
-**Alternativa com servidor (Vercel):** importe o repositório em vercel.com/new. A rota `/api/contact` passa a ser usada (envio via Resend ou webhook — ver "Formulário de contato").
+**Alternativa estática (GitHub Pages):** o workflow `.github/workflows/deploy-pages.yml` está disponível só para execução manual (Actions → Run workflow).
 
 ## Visibilidade nas buscas (SEO)
 

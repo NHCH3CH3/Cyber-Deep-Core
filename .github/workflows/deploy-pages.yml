@@ -1,10 +1,9 @@
-# Publica a versão estática do site no GitHub Pages a cada push na branch main.
-# Requer: Settings → Pages → Source: "GitHub Actions".
+# Publicação alternativa (estática) no GitHub Pages — DESATIVADA no automático.
+# O site oficial é publicado pela Vercel (https://cyberdeepcore.com.br).
+# Para usar o Pages de novo: Actions → "Deploy GitHub Pages" → Run workflow.
 name: Deploy GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
