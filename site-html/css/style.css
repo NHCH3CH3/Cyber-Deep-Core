@@ -875,3 +875,8 @@ ul, ol { list-style: none; }
 .teaser__stack img:nth-child(3) { right: 0; top: 18%; transform: rotate(6deg); }
 .teaser:hover .teaser__stack img:nth-child(1) { transform: rotate(-9deg) translateX(-10px); }
 .teaser:hover .teaser__stack img:nth-child(3) { transform: rotate(9deg) translateX(10px); }
+
+/* 21. Logo oficial ------------------------------------------------------- */
+.logo__mark { height: 34px; width: auto; flex-shrink: 0; filter: drop-shadow(0 0 10px rgba(77, 141, 255, 0.25)); }
+@media (min-width: 768px) { .logo__mark { height: 38px; } }
+.signature__mark { width: 88px; height: auto; filter: drop-shadow(0 0 24px rgba(77, 141, 255, 0.35)); }
