@@ -869,3 +869,44 @@ ul, ol { list-style: none; }
 .logo__mark { height: 34px; width: auto; flex-shrink: 0; filter: drop-shadow(0 0 10px rgba(77, 141, 255, 0.25)); }
 @media (min-width: 768px) { .logo__mark { height: 38px; } }
 .signature__mark { width: 88px; height: auto; filter: drop-shadow(0 0 24px rgba(77, 141, 255, 0.35)); }
+
+/* 22. Páginas de serviço (SEO) ------------------------------------------- */
+.svc-hero h1 { max-width: 16ch; font-size: clamp(2.6rem, 7vw, 5.4rem); }
+.crumbs { display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mist); }
+.crumbs a:hover { color: var(--paper); }
+.crumbs [aria-current] { color: var(--signal-soft); }
+.svc-intro { display: grid; gap: 2rem; }
+@media (min-width: 1000px) { .svc-intro { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+.svc-intro .h2 { margin-top: 0; font-size: clamp(2rem, 4.6vw, 3.4rem); }
+.svc-intro__text { display: grid; gap: 1.25rem; font-size: 1.08rem; line-height: 1.7; color: var(--fog); align-content: start; }
+.feats { margin-top: 3rem; display: grid; gap: 1px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--line); }
+@media (min-width: 640px) { .feats { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .feats { grid-template-columns: repeat(3, 1fr); } }
+.feat { background: var(--void); padding: 1.75rem; }
+.feat__n { font-size: 0.75rem; letter-spacing: 0.18em; color: var(--signal); }
+.feat h3 { margin-top: 1.25rem; font-family: var(--font-display); font-weight: 500; font-size: 1.3rem; letter-spacing: -0.02em; }
+.feat p { margin-top: 0.5rem; color: var(--fog); line-height: 1.6; font-size: 0.97rem; }
+.svc-types__title { margin-top: 3rem; font-family: var(--font-display); font-weight: 500; font-size: 1.4rem; letter-spacing: -0.02em; }
+.svc-types { margin-top: 1rem; }
+.svc-shot { display: block; border-radius: 0.6rem; overflow: hidden; border: 1px solid var(--line-strong); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.8); }
+.svc-shot img { width: 100%; height: auto; transition: transform 1.2s var(--ease); }
+.svc-shot:hover img { transform: scale(1.03); }
+.faq-list { margin-top: 2.5rem; display: grid; gap: 0.75rem; max-width: 52rem; }
+.faq-list details { border: 1px solid var(--line); border-radius: 0.9rem; background: var(--void); padding: 1.2rem 1.4rem; }
+.faq-list summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; font-family: var(--font-display); font-weight: 500; font-size: 1.1rem; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; color: var(--signal); font-size: 1.4rem; line-height: 1; transition: transform 0.3s; }
+.faq-list details[open] summary::after { transform: rotate(45deg); }
+.faq-list p { margin-top: 0.9rem; color: var(--fog); line-height: 1.7; }
+.related { display: grid; gap: 1rem; }
+@media (min-width: 900px) { .related { grid-template-columns: repeat(3, 1fr); } }
+.related a { display: grid; gap: 0.75rem; height: 100%; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; background: rgba(17, 21, 27, 0.4); transition: border-color 0.3s, transform 0.4s var(--ease); }
+.related a:hover { border-color: rgba(77, 141, 255, 0.5); transform: translateY(-3px); }
+.related b { font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; line-height: 1.25; letter-spacing: -0.01em; }
+.related .go { font-size: 0.8rem; color: var(--signal-soft); margin-top: auto; }
+.footer__services { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(245, 247, 250, 0.07); }
+.footer__services ul { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; }
+.footer__services a { font-size: 0.875rem; color: var(--fog); }
+.footer__services a:hover { color: var(--paper); }
+.solution__link { margin-top: 1rem; font-size: 0.8rem; letter-spacing: 0.06em; color: var(--signal-soft); position: relative; z-index: 2; }
+.solution__link:hover { color: var(--paper); }

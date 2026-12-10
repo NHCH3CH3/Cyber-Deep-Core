@@ -21,3 +21,15 @@ Discovery → Architecture → Development → Evolution.
 ## Páginas
 - [Início](https://cyberdeepcore.com.br/)
 - [Política de Privacidade](https://cyberdeepcore.com.br/privacidade.html)
+
+## Serviços (páginas)
+Atendimento: Campinas e região (SP) e todo o Brasil online.
+- [Criação de sites](https://cyberdeepcore.com.br/criacao-de-sites/)
+- [Sistemas sob medida](https://cyberdeepcore.com.br/sistemas-sob-medida/)
+- [Dashboards e BI](https://cyberdeepcore.com.br/dashboards-e-bi/)
+- [Site para confeitaria](https://cyberdeepcore.com.br/site-para-confeitaria/)
+- [Site para salão de beleza](https://cyberdeepcore.com.br/site-para-salao-de-beleza/)
+- [Site para esmalteria](https://cyberdeepcore.com.br/site-para-esmalteria/)
+- [Site para velas aromáticas](https://cyberdeepcore.com.br/site-para-loja-de-velas/)
+- [Site para contabilidade](https://cyberdeepcore.com.br/site-para-contabilidade/)
+- [Catálogo de modelos de sites](https://cyberdeepcore.com.br/catalogo.html)
