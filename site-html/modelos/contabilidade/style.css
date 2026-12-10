@@ -113,3 +113,6 @@ h1, h2, h3, .logo { font-weight: 800; letter-spacing: -0.035em; line-height: 1.0
 .cta h2 { color: #fff; margin-top: 0; }
 .cta p { color: #b8c7d6; margin-top: 0.75rem; }
 .foot { padding: 3rem 0 6rem; text-align: center; color: var(--soft); font-size: 0.9rem; }
+
+/* Cores dos blocos extras compartilhados (shared.css) */
+:root { --x-surface: #fff; --x-ink: #0f2a44; --x-muted: #5b6b7c; --x-accent: #0e9f7e; --x-on-accent: #fff; --x-border: #dce5ee; --x-radius: 1.25rem; --x-head: "Manrope", system-ui, sans-serif; }

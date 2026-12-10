@@ -89,3 +89,6 @@ em { font-style: italic; color: var(--gold-l); }
 .quote p { font-family: "Playfair Display", serif; font-style: italic; font-size: clamp(1.8rem, 5vw, 3.4rem); max-width: 22ch; margin-inline: auto; line-height: 1.15; }
 .quote .btn { margin-top: 2.5rem; }
 .foot { border-top: 1px solid var(--line); padding: 3rem 0 6rem; text-align: center; color: var(--mut); font-size: 0.85rem; letter-spacing: 0.05em; }
+
+/* Cores dos blocos extras compartilhados (shared.css) */
+:root { --x-surface: #17130f; --x-ink: #f4ede2; --x-muted: #a89c8a; --x-accent: #c9a45c; --x-on-accent: #0e0c0a; --x-border: rgba(201,164,92,.25); --x-radius: 0; --x-head: "Playfair Display", Georgia, serif; }

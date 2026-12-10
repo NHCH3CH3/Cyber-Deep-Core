@@ -69,3 +69,9 @@ Cada pasta abaixo é uma página focada em uma busca do Google, com título, des
 - Posicionamento dos textos: **atendimento em todo o Brasil, com sede em Campinas-SP**.
 - Os textos ficam em `../seo/content.py`; rode `python3 seo/build.py site-html` (na raiz do repositório) para regerar as páginas. Também dá para editar o `index.html` de cada pasta direto.
 - Página nova: adicione um bloco em `content.py`, regere, e inclua a URL em `sitemap.xml` e no rodapé (`footer__services`).
+
+## Catálogo (apresentação) e blocos extras dos modelos
+
+- `catalogo.html` é gerado por `seo/build_catalog.py` (rode `python3 seo/build_catalog.py site-html` na raiz do repositório). Os textos dos cards ficam na lista `MODELS` desse arquivo. Também dá para editar o `catalogo.html` direto.
+- Modelos disponíveis: bolo-de-pote, confeitaria, salao-de-beleza, esmalteria, vela-aromatica, contabilidade.
+- Todos os modelos têm depoimentos (ilustrativos), perguntas frequentes, bloco de atendimento e botão flutuante de WhatsApp. O visual desses blocos vem de `modelos/shared.css` (classes `x-*`) e as cores são definidas no fim do `style.css` de cada modelo (`--x-*`).

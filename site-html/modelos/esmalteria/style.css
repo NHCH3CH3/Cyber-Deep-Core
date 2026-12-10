@@ -105,3 +105,6 @@ h1, h2, h3, .logo { font-family: "Syne", system-ui, sans-serif; font-weight: 800
 .cta p { margin: 1rem auto 0; max-width: 30rem; font-size: 1.1rem; }
 .cta .btn { margin-top: 2rem; background: #fff; color: var(--ink); }
 .foot { padding: 3rem 0 6rem; text-align: center; color: var(--soft); font-size: 0.9rem; }
+
+/* Cores dos blocos extras compartilhados (shared.css) */
+:root { --x-surface: #fff; --x-ink: #16121f; --x-muted: #5b5368; --x-accent: #ff5a5f; --x-on-accent: #fff; --x-border: #16121f; --x-radius: 1.5rem; --x-head: "Syne", system-ui, sans-serif; }

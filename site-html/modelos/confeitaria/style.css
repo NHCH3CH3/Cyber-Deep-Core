@@ -122,3 +122,6 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 700; line-hei
 .foot .logo { display: block; margin-bottom: 0.5rem; }
 .builder__duo { display: grid; grid-template-columns: 3fr 2fr; align-items: end; gap: 0.5rem; width: min(24rem, 100%); }
 .builder__duo svg { width: 100%; }
+
+/* Cores dos blocos extras compartilhados (shared.css) */
+:root { --x-surface: #fff; --x-ink: #3d2220; --x-muted: #7a5a55; --x-accent: #e8558a; --x-on-accent: #fff; --x-border: rgba(61,34,32,.18); --x-radius: 1.5rem; --x-head: "Fraunces", Georgia, serif; }

@@ -100,3 +100,6 @@ em { font-style: italic; color: var(--terra); }
 .drawer .btn { margin-top: 1rem; width: 100%; }
 
 .foot { padding: 3rem 0 6rem; text-align: center; color: var(--soft); font-size: 0.9rem; }
+
+/* Cores dos blocos extras compartilhados (shared.css) */
+:root { --x-surface: #efe4d6; --x-ink: #2b211b; --x-muted: #6f6258; --x-accent: #b4572e; --x-on-accent: #fff; --x-border: rgba(43,33,27,.12); --x-radius: 1.5rem; --x-head: "Fraunces", Georgia, serif; }

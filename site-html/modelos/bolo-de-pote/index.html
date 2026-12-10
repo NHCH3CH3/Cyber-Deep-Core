@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modelo Bolos de Pote · Catálogo CYBER DEEP CORE</title>
+  <meta name="description" content="Modelo demonstrativo de site para bolos de pote criado pela CYBER DEEP CORE." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#FFF8EC" />
+  <link rel="icon" href="../../assets/favicon-48.png" type="image/png" sizes="48x48" />
+  <link rel="stylesheet" href="../shared.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-model="Bolos de pote">
+
+  <header class="top">
+    <div class="wrap">
+      <a href="#" class="logo"><i aria-hidden="true"></i>Potelícia</a>
+      <nav class="nav" aria-label="Menu">
+        <a href="#sabores">Sabores</a>
+        <a href="#caixa">Monte sua caixa</a>
+        <a href="#festas">Festas e empresas</a>
+        <a href="#como">Como pedir</a>
+      </nav>
+      <div class="top__right">
+        <a href="#caixa" class="btn btn--grape">Pedir agora</a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag">🥄 Feito hoje, entregue geladinho</span>
+        <h1>Felicidade cabe <span>num <u>potinho.</u></span></h1>
+        <p>Bolos de pote artesanais, com camadas generosas de massa fofinha e recheio de verdade. Escolha os sabores, monte sua caixa e receba em casa.</p>
+        <div class="hero__btns">
+          <a href="#caixa" class="btn btn--grape">Montar minha caixa</a>
+          <a href="#sabores" class="btn btn--white">Ver sabores</a>
+        </div>
+        <ul class="hero__perks"><li>🛵 Entrega no mesmo dia</li><li>🎉 Kits para festa</li><li>💳 Pix e cartão</li></ul>
+      </div>
+      <div class="hero__jars" id="hero-jars" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true"><div class="strip__t">
+    <span>Ninho com morango</span><span>Brigadeiro</span><span>Red velvet</span><span>Maracujá</span><span>Prestígio</span><span>Paçoca</span>
+    <span>Ninho com morango</span><span>Brigadeiro</span><span>Red velvet</span><span>Maracujá</span><span>Prestígio</span><span>Paçoca</span>
+  </div></div>
+
+  <!-- Sabores -->
+  <section class="section" id="sabores">
+    <div class="wrap">
+      <p class="kicker" data-reveal>Sabores</p>
+      <h2 data-reveal style="--d:.05s">Qual é o seu favorito?</h2>
+      <p class="lead" data-reveal style="--d:.1s">Preços ilustrativos — no seu site, sabores e valores são os seus, atualizados quando quiser.</p>
+      <div class="filters" id="filters"></div>
+      <div class="flavors" id="flavors"></div>
+    </div>
+  </section>
+
+  <!-- Monte sua caixa -->
+  <section class="section" id="caixa" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="box">
+        <div class="box__pick">
+          <p class="kicker">Interativo</p>
+          <h2>Monte sua caixa.</h2>
+          <p class="lead">Escolha o tamanho e distribua os sabores. O pedido já sai pronto para o WhatsApp.</p>
+          <div class="sizes" id="sizes" role="group" aria-label="Tamanho da caixa"></div>
+          <div class="rows" id="rows"></div>
+        </div>
+        <aside class="box__view" aria-live="polite">
+          <h3>Sua caixa</h3>
+          <div class="tray" id="tray" aria-hidden="true"></div>
+          <div class="bar"><i id="bar"></i></div>
+          <p class="box__status" id="status"></p>
+          <div class="box__total"><span>Total</span><b id="total">R$ 0</b></div>
+          <a href="#" class="btn btn--mango" id="order" data-demo="No seu site, este botão envia a caixa montada, com todos os sabores e o valor, direto para o seu WhatsApp.">Pedir esta caixa</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Festas e empresas -->
+  <section class="section" id="festas" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="party">
+        <div data-reveal>
+          <p class="kicker" style="color:var(--ink)">Festas e empresas</p>
+          <h2>Quantos potes eu preciso?</h2>
+          <p class="lead">Aniversários, casamentos, lembrancinhas e eventos corporativos. Informe o número de convidados e veja a sugestão na hora.</p>
+        </div>
+        <div class="calc" data-reveal style="--d:.08s">
+          <label for="guests">Número de convidados</label>
+          <p class="calc__n"><span id="g-n">50</span> <small>convidados</small></p>
+          <input type="range" id="guests" min="10" max="200" step="5" value="50" />
+          <dl>
+            <dt>Potes sugeridos</dt><dd id="g-potes">—</dd>
+            <dt>Caixas com 12</dt><dd id="g-boxes">—</dd>
+            <dt>Estimativa</dt><dd id="g-price">—</dd>
+          </dl>
+          <a href="#" class="btn btn--grape" data-demo="No seu site, este botão envia o pedido de orçamento para festa com a quantidade calculada.">Pedir orçamento para festa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como pedir -->
+  <section class="section" id="como" style="padding-top:1rem">
+    <div class="wrap">
+      <p class="kicker" data-reveal>Como pedir</p>
+      <h2 data-reveal style="--d:.05s">Do clique à colherada.</h2>
+      <div class="steps">
+        <div class="step" data-reveal><b>1</b><h3>Escolha</h3><p>Sabores avulsos ou caixa montada.</p></div>
+        <div class="step" data-reveal style="--d:.06s"><b>2</b><h3>Envie</h3><p>O pedido chega organizado no WhatsApp.</p></div>
+        <div class="step" data-reveal style="--d:.12s"><b>3</b><h3>Pague</h3><p>Pix ou cartão, como preferir.</p></div>
+        <div class="step" data-reveal style="--d:.18s"><b>4</b><h3>Receba</h3><p>Entrega geladinha ou retirada.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos (ilustrativos) -->
+  <section class="x-section" id="depoimentos" style="padding-top:1rem">
+    <div class="wrap">
+      <p class="x-kicker" data-reveal>Depoimentos</p>
+      <h2 class="x-title" data-reveal style="--d:.05s">Quem prova, pede de novo.</h2>
+      <p class="x-note" data-reveal style="--d:.1s">Depoimentos ilustrativos — no seu site entram as avaliações reais dos seus clientes.</p>
+      <div class="x-reviews">
+        <figure class="x-review" data-reveal style="--d:0.00s"><span class="x-stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Pedi a caixa com 12 para o aniversário do meu filho e não sobrou um pote. Chegou geladinho e no horário.”</blockquote><footer><i aria-hidden="true">T</i><span><b>Tatiane O.</b>Caixa com 12</span></footer></figure>
+        <figure class="x-review" data-reveal style="--d:0.07s"><span class="x-stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Montei a caixa com meus sabores favoritos em um minuto. O de ninho com morango é surreal.”</blockquote><footer><i aria-hidden="true">L</i><span><b>Lucas P.</b>Caixa com 6</span></footer></figure>
+        <figure class="x-review" data-reveal style="--d:0.14s"><span class="x-stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Encomendamos para o evento da empresa e foi o maior sucesso. Atendimento super organizado.”</blockquote><footer><i aria-hidden="true">V</i><span><b>Vanessa K.</b>Pedido corporativo</span></footer></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="x-section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <p class="x-kicker" data-reveal>Perguntas frequentes</p>
+      <h2 class="x-title" data-reveal style="--d:.05s">Tire suas dúvidas.</h2>
+      <div class="x-faq">
+        <details><summary>Qual a validade dos bolos de pote?</summary><p>Mantidos na geladeira, duram alguns dias. A validade exata vem na etiqueta de cada pote.</p></details>
+        <details><summary>Vocês entregam?</summary><p>Sim, entregamos na região com taxa por bairro, e também há retirada no local.</p></details>
+        <details><summary>Posso misturar sabores na caixa?</summary><p>Pode! Use o Monte sua caixa e distribua os sabores como quiser.</p></details>
+        <details><summary>Fazem pedidos para festas e empresas?</summary><p>Sim. Use a calculadora de festas ou fale com a gente para kits e lembrancinhas personalizadas.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="x-section" id="atendimento" style="padding-top:0">
+    <div class="wrap">
+      <p class="x-kicker" data-reveal>Atendimento</p>
+      <h2 class="x-title" data-reveal style="--d:.05s">A gente leva até você.</h2>
+      <div class="x-info">
+        <div data-reveal><h3>Horários</h3><ul><li><span>Terça a sábado</span><b>11h – 20h</b></li><li><span>Domingo</span><b>12h – 18h</b></li><li><span>Segunda</span><b>Fechado</b></li></ul></div>
+        <div data-reveal style="--d:.07s"><h3>Entrega e retirada</h3><p>Seu endereço aqui. Entregas na região com taxa calculada por bairro.</p><p><a href="#" data-demo="No seu site, este link mostra os bairros atendidos e as taxas de entrega.">Ver área de entrega</a></p></div>
+        <div data-reveal style="--d:.14s"><h3>Fale com a gente</h3><p>Pedidos, encomendas e dúvidas com resposta rápida.</p><p><a href="#" data-demo="No seu site, este link abre o WhatsApp da sua marca com uma mensagem pronta.">Chamar no WhatsApp</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta" data-reveal>
+        <h2>Bateu a vontade?</h2>
+        <p>Monte sua caixa agora e receba ainda hoje.</p>
+        <a href="#caixa" class="btn btn--mango">Montar minha caixa</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>Potelícia</b> · Seu endereço aqui · Seus horários · @suamarca</p>
+    <p style="margin-top:.5rem">Modelo criado por <a href="../../index.html" style="text-decoration:underline">CYBER DEEP CORE</a> · <span data-year></span></p>
+  </footer>
+
+  <a href="#" class="x-wa" data-demo="No seu site, este botão fica sempre visível e abre o WhatsApp da sua marca."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.39 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg><span>WhatsApp</span></a>
+
+  <script src="../../js/config.js"></script>
+  <script src="../shared.js"></script>
+  <script>
+  (function () {
+    // Pote ilustrado: 4 camadas (de baixo para cima) + cobertura
+    function jar(l, top) {
+      var y = [150, 120, 90, 60], out = '<svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">' +
+        '<ellipse cx="60" cy="190" rx="44" ry="6" fill="#2b1b3d" opacity=".12"/>' +
+        '<clipPath id="c"><rect x="18" y="52" width="84" height="132" rx="14"/></clipPath><g clip-path="url(#c)">';
+      for (var i = 0; i < 4; i++) out += '<rect x="18" y="' + y[i] + '" width="84" height="34" fill="' + l[i] + '"/><path d="M18 ' + y[i] + ' q10.5 7 21 0 t21 0 t21 0 t21 0" fill="none" stroke="#2b1b3d" stroke-opacity=".15" stroke-width="2"/>';
+      out += '<rect x="18" y="52" width="84" height="12" fill="' + top + '"/></g>' +
+        '<rect x="18" y="52" width="84" height="132" rx="14" fill="none" stroke="#2b1b3d" stroke-width="3"/>' +
+        '<path d="M28 70v96" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".45"/>' +
+        '<rect x="12" y="34" width="96" height="22" rx="7" fill="#fff" stroke="#2b1b3d" stroke-width="3"/>' +
+        '<rect x="12" y="40" width="96" height="6" fill="' + top + '" stroke="#2b1b3d" stroke-width="2"/><circle cx="60" cy="43" r="9" fill="' + top + '" stroke="#2b1b3d" stroke-width="2.5"/>' +
+        '</svg>';
+      return out;
+    }
+    var F = [
+      // nome, categoria, descrição, preço, camadas, cobertura, fundo
+      ["Ninho com morango", "Frutas", "Creme de leite Ninho e geleia de morango.", 12, ["#f7e3b5", "#ff6f91", "#fff6dd", "#ff6f91"], "#ff4f79", "#ffe1ea"],
+      ["Brigadeiro", "Clássicos", "Massa de chocolate e brigadeiro cremoso.", 11, ["#6b3a2a", "#3d2015", "#6b3a2a", "#3d2015"], "#3d2015", "#f1e2d8"],
+      ["Red velvet", "Especiais", "Massa aveludada e cream cheese.", 13, ["#b8323f", "#fff6ee", "#b8323f", "#fff6ee"], "#b8323f", "#fde4e4"],
+      ["Maracujá", "Frutas", "Mousse de maracujá com calda da fruta.", 12, ["#f7e3b5", "#ffd24a", "#fff6dd", "#ffb81f"], "#ffb81f", "#fff3c9"],
+      ["Prestígio", "Clássicos", "Chocolate com beijinho de coco.", 12, ["#6b3a2a", "#fffaf0", "#6b3a2a", "#fffaf0"], "#fffaf0", "#eee5dc"],
+      ["Paçoca", "Especiais", "Doce de leite e paçoca crocante.", 12, ["#f7e3b5", "#c98a4a", "#f7e3b5", "#e2b071"], "#c98a4a", "#f7e9d6"],
+      ["Limão", "Frutas", "Mousse de limão e raspas frescas.", 11, ["#f7e3b5", "#d9f28a", "#fff6dd", "#bfe05a"], "#bfe05a", "#f0f9d6"],
+      ["Churros", "Especiais", "Doce de leite, canela e açúcar.", 13, ["#e2b071", "#b06a2c", "#e2b071", "#b06a2c"], "#e2b071", "#f9ead8"],
+    ];
+    document.getElementById("hero-jars").innerHTML = jar(F[3][4], F[3][5]) + jar(F[0][4], F[0][5]) + jar(F[1][4], F[1][5]);
+
+    // ---------- Sabores ----------
+    var CATS = ["Todos", "Clássicos", "Frutas", "Especiais"], cat = 0;
+    var grid = document.getElementById("flavors"), fl = document.getElementById("filters");
+    function renderFlavors() {
+      grid.innerHTML = F.filter(function (f) { return cat === 0 || f[1] === CATS[cat]; }).map(function (f, i) {
+        return '<article class="flavor" style="animation-delay:' + i * 0.05 + 's"><div class="flavor__art" style="background:' + f[6] + '">' + jar(f[4], f[5]) + '</div><h3>' + f[0] + '</h3><p>' + f[2] + '</p>' +
+          '<div class="flavor__foot"><b>R$ ' + f[3] + '</b><button type="button" data-add="' + F.indexOf(f) + '">+ Caixa</button></div></article>';
+      }).join("");
+    }
+    CATS.forEach(function (c, i) {
+      var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.setAttribute("aria-pressed", String(i === 0));
+      b.addEventListener("click", function () { cat = i; fl.querySelectorAll("button").forEach(function (x, j) { x.setAttribute("aria-pressed", String(i === j)); }); renderFlavors(); });
+      fl.appendChild(b);
+    });
+    renderFlavors();
+
+    // ---------- Monte sua caixa ----------
+    var SIZES = [[4, 46, 2], [6, 66, 3], [12, 126, 4]]; // potes, preço da caixa, colunas
+    var size = 1, qty = F.map(function () { return 0; });
+    var rows = document.getElementById("rows"), tray = document.getElementById("tray");
+    function count() { return qty.reduce(function (a, b) { return a + b; }, 0); }
+    function renderBox() {
+      var cap = SIZES[size][0], n = count();
+      rows.querySelectorAll(".row").forEach(function (r, i) {
+        r.querySelector("output").textContent = qty[i];
+        r.querySelector("[data-m]").disabled = qty[i] === 0;
+        r.querySelector("[data-p]").disabled = n >= cap;
+      });
+      tray.style.gridTemplateColumns = "repeat(" + SIZES[size][2] + ", 1fr)";
+      var cells = [];
+      qty.forEach(function (q, i) { for (var k = 0; k < q; k++) cells.push(F[i][5]); });
+      var html = "";
+      for (var k = 0; k < cap; k++) html += cells[k] ? '<div class="on" style="background:' + cells[k] + '"></div>' : "<div></div>";
+      tray.innerHTML = html;
+      document.getElementById("bar").style.width = (n / cap) * 100 + "%";
+      document.getElementById("status").textContent = n === cap ? "Caixa completa! 🎉" : "Faltam " + (cap - n) + " de " + cap + " potes";
+      document.getElementById("total").textContent = "R$ " + SIZES[size][1];
+      document.getElementById("order").toggleAttribute("disabled", n !== cap);
+    }
+    var sz = document.getElementById("sizes");
+    SIZES.forEach(function (s, i) {
+      var b = document.createElement("button"); b.type = "button"; b.innerHTML = s[0] + " potes<small>R$ " + s[1] + "</small>"; b.setAttribute("aria-pressed", String(i === size));
+      b.addEventListener("click", function () {
+        size = i; sz.querySelectorAll("button").forEach(function (x, j) { x.setAttribute("aria-pressed", String(i === j)); });
+        while (count() > SIZES[size][0]) { for (var k = qty.length - 1; k >= 0; k--) if (qty[k] > 0) { qty[k]--; break; } }
+        renderBox();
+      });
+      sz.appendChild(b);
+    });
+    F.forEach(function (f, i) {
+      var r = document.createElement("div"); r.className = "row";
+      r.innerHTML = '<i style="background:' + f[5] + '"></i><span>' + f[0] + '</span><div class="qty"><button type="button" data-m aria-label="Remover ' + f[0] + '">−</button><output>0</output><button type="button" data-p aria-label="Adicionar ' + f[0] + '">+</button></div>';
+      r.querySelector("[data-m]").addEventListener("click", function () { if (qty[i] > 0) { qty[i]--; renderBox(); } });
+      r.querySelector("[data-p]").addEventListener("click", function () { if (count() < SIZES[size][0]) { qty[i]++; renderBox(); } });
+      rows.appendChild(r);
+    });
+    grid.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-add]"); if (!b) return;
+      var i = +b.dataset.add;
+      if (count() < SIZES[size][0]) { qty[i]++; renderBox(); b.textContent = "Adicionado ✓"; setTimeout(function () { b.textContent = "+ Caixa"; }, 1200); }
+      else { b.textContent = "Caixa cheia"; setTimeout(function () { b.textContent = "+ Caixa"; }, 1200); }
+    });
+    renderBox();
+
+    // ---------- Calculadora de festa ----------
+    var g = document.getElementById("guests");
+    function party() {
+      var n = +g.value, potes = Math.ceil(n * 1.2), boxes = Math.ceil(potes / 12);
+      document.getElementById("g-n").textContent = n;
+      document.getElementById("g-potes").textContent = potes + " potes";
+      document.getElementById("g-boxes").textContent = boxes;
+      document.getElementById("g-price").textContent = "a partir de R$ " + (boxes * 126).toLocaleString("pt-BR");
+    }
+    g.addEventListener("input", party); party();
+  })();
+  </script>
+</body>
+</html>

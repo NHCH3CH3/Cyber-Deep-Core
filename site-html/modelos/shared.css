@@ -4,6 +4,7 @@
    Cada modelo tem o próprio style.css com cores e layout.
    ========================================================================== */
 @font-face { font-family: "Space Grotesk"; src: url("../assets/fonts/space-grotesk.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("fonts/fredoka.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 @font-face { font-family: "Fraunces"; src: url("fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Jost"; src: url("fonts/jost.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Manrope"; src: url("fonts/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
@@ -75,3 +76,40 @@ ul, ol { list-style: none; }
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
   [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* ==========================================================================
+   Blocos extras compartilhados (depoimentos, dúvidas, atendimento, WhatsApp)
+   Cada modelo define as cores em :root: --x-surface, --x-ink, --x-muted,
+   --x-accent, --x-on-accent, --x-border, --x-radius, --x-head.
+   ========================================================================== */
+.x-section { padding: 5rem 0; }
+.x-kicker { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--x-accent); }
+.x-title { margin-top: 0.75rem; font-family: var(--x-head); font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; color: var(--x-ink); }
+.x-note { margin-top: 0.5rem; font-size: 0.85rem; color: var(--x-muted); }
+.x-reviews { margin-top: 2.5rem; display: grid; gap: 1rem; }
+@media (min-width: 800px) { .x-reviews { grid-template-columns: repeat(3, 1fr); } }
+.x-review { background: var(--x-surface); border: 1px solid var(--x-border); border-radius: var(--x-radius); padding: 1.75rem; display: flex; flex-direction: column; gap: 1rem; color: var(--x-ink); }
+.x-stars { color: var(--x-accent); letter-spacing: 0.2em; font-size: 1rem; }
+.x-review blockquote { font-size: 1.05rem; line-height: 1.55; }
+.x-review footer { margin-top: auto; display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--x-muted); }
+.x-review footer i { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--x-accent); color: var(--x-on-accent); font-style: normal; font-weight: 800; }
+.x-review footer b { display: block; color: var(--x-ink); }
+.x-faq { margin-top: 2rem; display: grid; gap: 0.75rem; max-width: 48rem; }
+.x-faq details { background: var(--x-surface); border: 1px solid var(--x-border); border-radius: var(--x-radius); padding: 1.1rem 1.3rem; color: var(--x-ink); }
+.x-faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; }
+.x-faq summary::-webkit-details-marker { display: none; }
+.x-faq summary::after { content: "+"; color: var(--x-accent); font-size: 1.4rem; line-height: 1; transition: transform 0.3s; }
+.x-faq details[open] summary::after { transform: rotate(45deg); }
+.x-faq p { margin-top: 0.75rem; color: var(--x-muted); line-height: 1.6; }
+.x-info { margin-top: 2.5rem; display: grid; gap: 1rem; }
+@media (min-width: 800px) { .x-info { grid-template-columns: repeat(3, 1fr); } }
+.x-info > div { background: var(--x-surface); border: 1px solid var(--x-border); border-radius: var(--x-radius); padding: 1.75rem; color: var(--x-ink); }
+.x-info h3 { font-family: var(--x-head); font-size: 1.3rem; }
+.x-info p, .x-info li { margin-top: 0.5rem; color: var(--x-muted); line-height: 1.6; }
+.x-info li { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.35rem; }
+.x-info li b { color: var(--x-ink); font-weight: 600; }
+.x-info a { color: var(--x-accent); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.x-wa { position: fixed; right: 1rem; bottom: 1rem; z-index: 90; display: inline-flex; align-items: center; gap: 0.5rem; background: #25d366; color: #fff; border-radius: 999px; padding: 0.8rem 1.1rem; font: 700 0.9rem/1 "Space Grotesk", system-ui, sans-serif; box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.45); transition: transform 0.25s; }
+.x-wa:hover { transform: translateY(-3px); }
+.x-wa svg { width: 1.25rem; height: 1.25rem; }
+@media (max-width: 480px) { .x-wa span { display: none; } .x-wa { padding: 0.9rem; } }

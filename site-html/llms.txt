@@ -27,6 +27,7 @@ Atendimento: todo o Brasil (online). Sede: Campinas-SP.
 - [Criação de sites](https://cyberdeepcore.com.br/criacao-de-sites/)
 - [Sistemas sob medida](https://cyberdeepcore.com.br/sistemas-sob-medida/)
 - [Dashboards e BI](https://cyberdeepcore.com.br/dashboards-e-bi/)
+- [Site para bolo de pote](https://cyberdeepcore.com.br/site-para-bolo-de-pote/)
 - [Site para confeitaria](https://cyberdeepcore.com.br/site-para-confeitaria/)
 - [Site para salão de beleza](https://cyberdeepcore.com.br/site-para-salao-de-beleza/)
 - [Site para esmalteria](https://cyberdeepcore.com.br/site-para-esmalteria/)
