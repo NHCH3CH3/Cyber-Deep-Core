@@ -23,7 +23,7 @@ Discovery → Architecture → Development → Evolution.
 - [Política de Privacidade](https://cyberdeepcore.com.br/privacidade.html)
 
 ## Serviços (páginas)
-Atendimento: Campinas e região (SP) e todo o Brasil online.
+Atendimento: todo o Brasil (online). Sede: Campinas-SP.
 - [Criação de sites](https://cyberdeepcore.com.br/criacao-de-sites/)
 - [Sistemas sob medida](https://cyberdeepcore.com.br/sistemas-sob-medida/)
 - [Dashboards e BI](https://cyberdeepcore.com.br/dashboards-e-bi/)

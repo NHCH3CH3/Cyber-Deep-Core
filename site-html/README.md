@@ -66,6 +66,6 @@ Botões com `data-demo="..."` exibem um aviso explicando o que fariam no site re
 Cada pasta abaixo é uma página focada em uma busca do Google, com título, descrição, perguntas frequentes e dados estruturados próprios:
 `criacao-de-sites/`, `sistemas-sob-medida/`, `dashboards-e-bi/`, `site-para-confeitaria/`, `site-para-salao-de-beleza/`, `site-para-esmalteria/`, `site-para-loja-de-velas/`, `site-para-contabilidade/`.
 
-- Região-alvo dos textos: **Campinas e região** + todo o Brasil online.
+- Posicionamento dos textos: **atendimento em todo o Brasil, com sede em Campinas-SP**.
 - Os textos ficam em `../seo/content.py`; rode `python3 seo/build.py site-html` (na raiz do repositório) para regerar as páginas. Também dá para editar o `index.html` de cada pasta direto.
 - Página nova: adicione um bloco em `content.py`, regere, e inclua a URL em `sitemap.xml` e no rodapé (`footer__services`).

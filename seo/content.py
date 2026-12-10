@@ -1,14 +1,14 @@
 # Conteúdo das páginas de SEO. Região-alvo:
-REGION = "Campinas e região"
+REGION = "todo o Brasil"
 CITY = "Campinas"
 
 PAGES = [
  {
   "slug": "criacao-de-sites",
-  "title": "Criação de Sites para Empresas em Campinas | CYBER DEEP CORE",
-  "desc": "Criação de sites profissionais para empresas em Campinas e região e em todo o Brasil: design sob medida, rápido, otimizado para o Google e integrado ao WhatsApp.",
+  "title": "Criação de Sites para Empresas em Todo o Brasil | CYBER DEEP CORE",
+  "desc": "Criação de sites profissionais para empresas de todo o Brasil, com sede em Campinas-SP: design sob medida, rápido, otimizado para o Google e integrado ao WhatsApp.",
   "kicker": "Criação de sites",
-  "h1": "Criação de sites para empresas em <span class=\"accent\">Campinas e região.</span>",
+  "h1": "Criação de sites para empresas de <span class=\"accent\">todo o Brasil.</span>",
   "lead": "Sites institucionais, landing pages e lojas virtuais com design exclusivo, carregamento rápido e estrutura pronta para aparecer no Google — feitos para transformar visitantes em clientes.",
   "intro_h": "Um site que trabalha pela sua empresa",
   "intro": [
@@ -27,7 +27,7 @@ PAGES = [
   "types": ["Site institucional", "Landing page para campanhas", "Loja virtual / catálogo", "Site com agendamento online", "Portfólio e cardápio digital", "Área do cliente"],
   "faq": [
    ("Quanto tempo leva para criar um site?", "Depende do tamanho e das funcionalidades. Um site institucional costuma ficar pronto em poucas semanas, após o alinhamento de conteúdo e identidade visual. Informamos o prazo exato na proposta."),
-   ("Vocês atendem só em Campinas?", "Atendemos Campinas e região também presencialmente, quando necessário, e empresas de todo o Brasil de forma online."),
+   ("Vocês atendem só em Campinas?", "Não. Nossa sede fica em Campinas-SP, mas atendemos empresas de todo o Brasil de forma online, do primeiro contato à entrega."),
    ("O site vai aparecer no Google?", "Todos os sites são entregues com a estrutura técnica de SEO, sitemap e dados estruturados, e orientamos o cadastro no Google Search Console. O posicionamento depende também de conteúdo e concorrência, e por isso trabalhamos páginas específicas para as buscas mais importantes do seu negócio."),
    ("Posso editar o site depois?", "Sim. Entregamos o site organizado e documentado, e também oferecemos acompanhamento e evolução contínua."),
   ],
@@ -36,8 +36,8 @@ PAGES = [
  },
  {
   "slug": "sistemas-sob-medida",
-  "title": "Desenvolvimento de Sistemas Sob Medida em Campinas | CYBER DEEP CORE",
-  "desc": "Desenvolvimento de sistemas sob medida, automação de processos e integração entre ferramentas para empresas em Campinas e região e em todo o Brasil.",
+  "title": "Desenvolvimento de Sistemas Sob Medida para Empresas | CYBER DEEP CORE",
+  "desc": "Desenvolvimento de sistemas sob medida, automação de processos e integração entre ferramentas para empresas de todo o Brasil, com sede em Campinas-SP.",
   "kicker": "Sistemas sob medida",
   "h1": "Desenvolvimento de sistemas <span class=\"accent\">sob medida</span> para a sua operação.",
   "lead": "Sistemas web, automações e integrações que eliminam planilhas paralelas, retrabalho e tarefas manuais — construídos em volta de como a sua empresa realmente funciona.",
@@ -60,7 +60,7 @@ PAGES = [
    ("Por que um sistema sob medida em vez de um pronto?", "Sistemas prontos obrigam a empresa a se adaptar a eles. Um sistema sob medida segue o seu processo, integra o que você já usa e evita pagar por funções que não fazem sentido para o seu negócio."),
    ("Como começa um projeto?", "Com uma etapa de descoberta: entendemos o processo atual, os gargalos e os objetivos. A partir disso desenhamos a arquitetura e apresentamos escopo, prazo e investimento."),
    ("Vocês integram com o sistema que já uso?", "Na maioria dos casos, sim — via API, planilhas, banco de dados ou automações. Avaliamos cada ferramenta na fase de descoberta."),
-   ("Atendem empresas fora de Campinas?", "Sim. Atendemos Campinas e região e empresas de todo o Brasil de forma online."),
+   ("Atendem empresas fora de Campinas?", "Sim. Temos sede em Campinas-SP e atendemos empresas de todo o Brasil de forma online."),
   ],
   "related": ["dashboards-e-bi", "criacao-de-sites", "site-para-contabilidade"],
   "service": "Desenvolvimento de sistemas sob medida",
@@ -68,7 +68,7 @@ PAGES = [
  {
   "slug": "dashboards-e-bi",
   "title": "Dashboards e Business Intelligence (BI) para Empresas | CYBER DEEP CORE",
-  "desc": "Criação de dashboards, painéis gerenciais e Business Intelligence para empresas em Campinas e região e em todo o Brasil: indicadores claros, financeiros e operacionais.",
+  "desc": "Criação de dashboards, painéis gerenciais e Business Intelligence para empresas de todo o Brasil, com sede em Campinas-SP: indicadores claros, financeiros e operacionais.",
   "kicker": "Dashboards e BI",
   "h1": "Dashboards e <span class=\"accent\">Business Intelligence</span> para decidir com clareza.",
   "lead": "Transformamos dados espalhados em planilhas, ERPs e sistemas em painéis visuais e atualizados — para você enxergar a operação e o financeiro da empresa em um só lugar.",
@@ -100,7 +100,7 @@ PAGES = [
   "slug": "site-para-confeitaria",
   "model": "confeitaria",
   "title": "Site para Confeitaria com Cardápio e Encomendas | CYBER DEEP CORE",
-  "desc": "Criação de site para confeitaria e docerias: cardápio online, encomendas pelo WhatsApp e “monte seu bolo” interativo. Atendemos Campinas e região e todo o Brasil.",
+  "desc": "Criação de site para confeitaria e docerias: cardápio online, encomendas pelo WhatsApp e “monte seu bolo” interativo. Atendemos todo o Brasil, com sede em Campinas-SP.",
   "kicker": "Site para confeitaria",
   "h1": "Site para confeitaria que <span class=\"accent\">vira encomenda.</span>",
   "lead": "Cardápio online, fotos que dão água na boca e pedidos direto no WhatsApp. Um site com a cara da sua confeitaria, pronto para receber encomendas todos os dias.",
@@ -131,7 +131,7 @@ PAGES = [
   "slug": "site-para-salao-de-beleza",
   "model": "salao-de-beleza",
   "title": "Site para Salão de Beleza com Agendamento Online | CYBER DEEP CORE",
-  "desc": "Criação de site para salão de beleza com agendamento online, tabela de serviços e equipe. Agenda cheia e atendimento organizado. Campinas e região e todo o Brasil.",
+  "desc": "Criação de site para salão de beleza com agendamento online, tabela de serviços e equipe. Agenda cheia e atendimento organizado. Atendimento em todo o Brasil, sede em Campinas-SP.",
   "kicker": "Site para salão de beleza",
   "h1": "Site para salão de beleza com <span class=\"accent\">agenda sempre cheia.</span>",
   "lead": "Serviços, preços, equipe e agendamento online em um site elegante, que valoriza o seu espaço e transforma visitas em horários marcados.",
@@ -162,7 +162,7 @@ PAGES = [
   "slug": "site-para-esmalteria",
   "model": "esmalteria",
   "title": "Site para Esmalteria e Nail Designer com Agenda Online | CYBER DEEP CORE",
-  "desc": "Criação de site para esmalteria e nail designer: agenda online, serviços com preços, galeria de nail art e provador de cores. Campinas e região e todo o Brasil.",
+  "desc": "Criação de site para esmalteria e nail designer: agenda online, serviços com preços, galeria de nail art e provador de cores. Atendimento em todo o Brasil, sede em Campinas-SP.",
   "kicker": "Site para esmalteria",
   "h1": "Site para esmalteria e nail designer <span class=\"accent\">com estilo.</span>",
   "lead": "Agenda online, serviços com preços, galeria de nail art e até um provador virtual de cores — um site cheio de personalidade que faz a cliente marcar horário.",
@@ -224,7 +224,7 @@ PAGES = [
   "slug": "site-para-contabilidade",
   "model": "contabilidade",
   "title": "Site para Escritório de Contabilidade | CYBER DEEP CORE",
-  "desc": "Criação de site para escritório de contabilidade: serviços, planos, diagnóstico online, área do cliente e captação de novos clientes. Campinas e região e todo o Brasil.",
+  "desc": "Criação de site para escritório de contabilidade: serviços, planos, diagnóstico online, área do cliente e captação de novos clientes. Atendimento em todo o Brasil, sede em Campinas-SP.",
   "kicker": "Site para contabilidade",
   "h1": "Site para escritório de contabilidade que <span class=\"accent\">gera clientes.</span>",
   "lead": "Serviços claros, planos, diagnóstico online que qualifica o cliente e área do cliente para documentos — um site que transmite autoridade e traz novos contratos.",

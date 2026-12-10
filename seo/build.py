@@ -50,12 +50,12 @@ for p in PAGES:
         {"@type": "Service", "@id": url + "#service", "name": p["service"], "serviceType": p["service"],
          "description": p["desc"], "url": url,
          "provider": {"@id": SITE + "/#organization"},
-         "areaServed": [{"@type": "City", "name": "Campinas"}, {"@type": "AdministrativeArea", "name": "Região Metropolitana de Campinas"}, {"@type": "Country", "name": "Brasil"}]},
+         "areaServed": {"@type": "Country", "name": "Brasil"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": p["kicker"], "item": url}]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q,a in p["faq"]]},
-        {"@type": "Organization", "@id": SITE + "/#organization", "name": "CYBER DEEP CORE", "url": SITE + "/", "logo": SITE + "/assets/logo.png"},
+        {"@type": "Organization", "@id": SITE + "/#organization", "name": "CYBER DEEP CORE", "url": SITE + "/", "logo": SITE + "/assets/logo.png", "address": {"@type": "PostalAddress", "addressLocality": "Campinas", "addressRegion": "SP", "addressCountry": "BR"}},
     ]}
     wa_msg = f"Olá! Vim pela página \"{p['kicker']}\" do site da CYBER DEEP CORE e quero um orçamento."
     html = f'''<!DOCTYPE html>
@@ -99,7 +99,7 @@ for p in PAGES:
           <a class="btn btn--primary" data-wa-msg="{wa_msg}" href="/#contato" target="_blank" rel="noopener noreferrer"><span>Pedir orçamento</span>{ARROW}</a>
           <a class="btn btn--outline" href="/#contato"><span>Formulário de contato</span>{ARROW}</a>
         </div>
-        <ul class="cat-hero__chips" data-reveal style="--delay:.24s" aria-label="Atendimento"><li>{REGION}</li><li>Todo o Brasil online</li><li>WhatsApp integrado</li></ul>
+        <ul class="cat-hero__chips" data-reveal style="--delay:.24s" aria-label="Atendimento"><li>Atendimento em todo o Brasil</li><li>Sede em Campinas-SP</li><li>WhatsApp integrado</li></ul>
       </div>
     </section>
 
@@ -151,7 +151,7 @@ for p in PAGES:
 {rel}
         </ul>
         <div class="cat-cta" data-reveal>
-          <div><h2>Vamos conversar sobre o seu projeto?</h2><p>Atendemos {REGION} e empresas de todo o Brasil. Resposta rápida pelo WhatsApp.</p></div>
+          <div><h2>Vamos conversar sobre o seu projeto?</h2><p>Atendemos empresas de todo o Brasil, com sede em Campinas-SP. Resposta rápida pelo WhatsApp.</p></div>
           <div class="btn-group"><a class="btn btn--primary" data-wa-msg="{wa_msg}" href="/#contato" target="_blank" rel="noopener noreferrer"><span>Falar no WhatsApp</span>{ARROW}</a></div>
         </div>
       </div>
